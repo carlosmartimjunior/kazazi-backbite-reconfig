@@ -1,0 +1,4994 @@
+{
+  "description": "Exhaustive support-P bridge-chain probe on base 3^k for k=7 (9 hard orbits) and k=8 (30 hard orbits)",
+  "k7_regression": {
+    "base_block_len": 3,
+    "chain_len_histogram": {
+      "1": 1,
+      "2": 6
+    },
+    "closed_m1": 1,
+    "closed_m2": 6,
+    "closed_m_ge3": 0,
+    "closed_orbits": 7,
+    "closed_words": 63,
+    "k": 7,
+    "max_b_endpoint": 4,
+    "max_jump": 3,
+    "n": 21,
+    "orbits": [
+      {
+        "b_c_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 9,
+          "3": 2,
+          "5": 8,
+          "6": 22,
+          "7": 16
+        },
+        "b_h_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 9,
+          "3": 2,
+          "5": 8,
+          "6": 22,
+          "7": 16
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          6
+        ],
+        "edge_diff_vector": [
+          2,
+          3,
+          3
+        ],
+        "index": 1,
+        "k": 7,
+        "min_chain_len": 2,
+        "n": 21,
+        "orbit_size": 14,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 5,
+          "neg_count": 6,
+          "run_count": 3,
+          "run_lengths": [
+            5,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -7
+            ],
+            [
+              -2,
+              -3,
+              -4,
+              -5,
+              -6
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 46,
+        "s_h_size": 46,
+        "survivor_diagnostics": null,
+        "total_paths": 92,
+        "witness_paths": [
+          [
+            4,
+            5,
+            6,
+            7,
+            8,
+            3,
+            2,
+            1,
+            0,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          [
+            4,
+            5,
+            18,
+            19,
+            20,
+            0,
+            1,
+            2,
+            3,
+            8,
+            7,
+            6,
+            11,
+            10,
+            9,
+            14,
+            15,
+            16,
+            17,
+            12,
+            13
+          ]
+        ],
+        "word": "1 -7 -2 -3 -4 -5 -6",
+        "word_vec": [
+          1,
+          -7,
+          -2,
+          -3,
+          -4,
+          -5,
+          -6
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 11,
+          "3": 4,
+          "5": 16,
+          "6": 16,
+          "7": 18
+        },
+        "b_h_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 11,
+          "3": 4,
+          "5": 16,
+          "6": 16,
+          "7": 18
+        },
+        "closed": true,
+        "decomp": [
+          14
+        ],
+        "edge_diff_vector": [
+          2,
+          3,
+          3
+        ],
+        "index": 2,
+        "k": 7,
+        "min_chain_len": 2,
+        "n": 21,
+        "orbit_size": 14,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 2,
+          "max_run": 3,
+          "neg_count": 5,
+          "run_count": 5,
+          "run_lengths": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -7
+            ],
+            [
+              -2,
+              -3,
+              -4
+            ],
+            [
+              6
+            ],
+            [
+              -5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 50,
+        "s_h_size": 50,
+        "survivor_diagnostics": null,
+        "total_paths": 100,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            7,
+            6,
+            11,
+            10,
+            9,
+            8,
+            3,
+            4,
+            5,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            0,
+            1,
+            2,
+            20,
+            19
+          ]
+        ],
+        "word": "1 -7 -2 -3 -4 6 -5",
+        "word_vec": [
+          1,
+          -7,
+          -2,
+          -3,
+          -4,
+          6,
+          -5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 11,
+          "3": 4,
+          "5": 16,
+          "6": 16,
+          "7": 18
+        },
+        "b_h_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 11,
+          "3": 4,
+          "5": 16,
+          "6": 16,
+          "7": 18
+        },
+        "closed": true,
+        "decomp": [
+          14
+        ],
+        "edge_diff_vector": [
+          2,
+          3,
+          2
+        ],
+        "index": 3,
+        "k": 7,
+        "min_chain_len": 2,
+        "n": 21,
+        "orbit_size": 7,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 3,
+          "max_run": 4,
+          "neg_count": 5,
+          "run_count": 4,
+          "run_lengths": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -7
+            ],
+            [
+              6
+            ],
+            [
+              -2,
+              -3,
+              -4,
+              -5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 50,
+        "s_h_size": 50,
+        "survivor_diagnostics": null,
+        "total_paths": 100,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            7,
+            6,
+            11,
+            10,
+            9,
+            8,
+            3,
+            4,
+            5,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            0,
+            1,
+            2,
+            20,
+            19,
+            18
+          ]
+        ],
+        "word": "1 -7 6 -2 -3 -4 -5",
+        "word_vec": [
+          1,
+          -7,
+          6,
+          -2,
+          -3,
+          -4,
+          -5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 9,
+          "3": 4,
+          "5": 16,
+          "6": 14,
+          "7": 18
+        },
+        "b_h_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 9,
+          "3": 4,
+          "5": 16,
+          "6": 14,
+          "7": 18
+        },
+        "closed": true,
+        "decomp": [
+          14
+        ],
+        "edge_diff_vector": [
+          3,
+          3,
+          3
+        ],
+        "index": 4,
+        "k": 7,
+        "min_chain_len": 2,
+        "n": 21,
+        "orbit_size": 7,
+        "ordinal_code": "PP/PS/SS",
+        "runs": {
+          "ap_seams": 3,
+          "max_run": 3,
+          "neg_count": 5,
+          "run_count": 4,
+          "run_lengths": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -6,
+              -7
+            ],
+            [
+              5
+            ],
+            [
+              -2,
+              -3,
+              -4
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 48,
+        "s_h_size": 48,
+        "survivor_diagnostics": null,
+        "total_paths": 96,
+        "witness_paths": [
+          [
+            1,
+            0,
+            20,
+            19,
+            18,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            2,
+            3,
+            4,
+            5,
+            6,
+            11,
+            10,
+            9,
+            8,
+            7
+          ],
+          [
+            1,
+            2,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            18,
+            19,
+            20,
+            0,
+            9,
+            10,
+            11,
+            6,
+            5,
+            4,
+            3,
+            8,
+            7
+          ]
+        ],
+        "word": "1 -6 -7 5 -2 -3 -4",
+        "word_vec": [
+          1,
+          -6,
+          -7,
+          5,
+          -2,
+          -3,
+          -4
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 9,
+          "3": 2,
+          "5": 8,
+          "6": 22,
+          "7": 16
+        },
+        "b_h_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 9,
+          "3": 2,
+          "5": 8,
+          "6": 22,
+          "7": 16
+        },
+        "closed": true,
+        "decomp": [
+          14
+        ],
+        "edge_diff_vector": [
+          3,
+          3,
+          2
+        ],
+        "index": 5,
+        "k": 7,
+        "min_chain_len": 2,
+        "n": 21,
+        "orbit_size": 7,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 5,
+          "max_run": 5,
+          "neg_count": 2,
+          "run_count": 2,
+          "run_lengths": [
+            5,
+            2
+          ],
+          "runs": [
+            [
+              -6,
+              -7
+            ],
+            [
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        "s_c_size": 46,
+        "s_h_size": 46,
+        "survivor_diagnostics": null,
+        "total_paths": 92,
+        "witness_paths": [
+          [
+            1,
+            0,
+            20,
+            19,
+            18,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            2,
+            3,
+            4,
+            5,
+            6,
+            11,
+            10,
+            9,
+            8,
+            7
+          ],
+          [
+            7,
+            8,
+            3,
+            4,
+            5,
+            6,
+            11,
+            10,
+            9,
+            14,
+            13,
+            12,
+            18,
+            19,
+            20,
+            0,
+            1,
+            2,
+            17,
+            16,
+            15
+          ]
+        ],
+        "word": "1 -6 -7 5 4 3 2",
+        "word_vec": [
+          1,
+          -6,
+          -7,
+          5,
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 7,
+          "3": 2,
+          "5": 8,
+          "6": 20,
+          "7": 16
+        },
+        "b_h_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 7,
+          "3": 2,
+          "5": 8,
+          "6": 20,
+          "7": 16
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          6
+        ],
+        "edge_diff_vector": [
+          2,
+          3,
+          2
+        ],
+        "index": 6,
+        "k": 7,
+        "min_chain_len": 2,
+        "n": 21,
+        "orbit_size": 7,
+        "ordinal_code": "PS",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 3,
+          "neg_count": 6,
+          "run_count": 3,
+          "run_lengths": [
+            3,
+            3,
+            1
+          ],
+          "runs": [
+            [
+              -5,
+              -6,
+              -7
+            ],
+            [
+              -2,
+              -3,
+              -4
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 44,
+        "s_h_size": 44,
+        "survivor_diagnostics": null,
+        "total_paths": 88,
+        "witness_paths": [
+          [
+            7,
+            6,
+            5,
+            4,
+            3,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            2,
+            1,
+            0,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15
+          ],
+          [
+            7,
+            6,
+            11,
+            10,
+            9,
+            8,
+            3,
+            4,
+            5,
+            18,
+            19,
+            20,
+            0,
+            1,
+            2,
+            14,
+            13,
+            12,
+            17,
+            16,
+            15
+          ]
+        ],
+        "word": "1 -5 -6 -7 -2 -3 -4",
+        "word_vec": [
+          1,
+          -5,
+          -6,
+          -7,
+          -2,
+          -3,
+          -4
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 7,
+          "3": 2,
+          "5": 8,
+          "6": 20,
+          "7": 16
+        },
+        "b_h_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 7,
+          "3": 2,
+          "5": 8,
+          "6": 20,
+          "7": 16
+        },
+        "closed": false,
+        "decomp": [
+          14
+        ],
+        "edge_diff_vector": null,
+        "index": 7,
+        "k": 7,
+        "min_chain_len": null,
+        "n": 21,
+        "orbit_size": 7,
+        "ordinal_code": "PS",
+        "runs": {
+          "ap_seams": 5,
+          "max_run": 4,
+          "neg_count": 3,
+          "run_count": 2,
+          "run_lengths": [
+            4,
+            3
+          ],
+          "runs": [
+            [
+              -5,
+              -6,
+              -7
+            ],
+            [
+              4,
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        "s_c_size": 44,
+        "s_h_size": 44,
+        "survivor_diagnostics": {
+          "bridge_component_sizes": [
+            44,
+            44
+          ],
+          "bridge_components_count": 2,
+          "comp_sc_size": 44,
+          "comp_sh_size": 44,
+          "min_b_c_from_sh": 5,
+          "min_b_c_in_sh": 5,
+          "min_b_h_from_sc": 5,
+          "min_b_h_in_sc": 5,
+          "min_chain_len_at_min_jump": 2,
+          "min_jump_between_sh_sc_comps": 4,
+          "min_jump_edge_diff_vector": [
+            2,
+            4,
+            3
+          ],
+          "min_jump_to_connect": 4,
+          "min_jump_witness_paths": [
+            [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              2,
+              1,
+              0,
+              20,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            [
+              4,
+              3,
+              8,
+              7,
+              6,
+              5,
+              0,
+              1,
+              2,
+              14,
+              13,
+              12,
+              11,
+              10,
+              9,
+              18,
+              17,
+              16,
+              15,
+              20,
+              19
+            ]
+          ]
+        },
+        "total_paths": 88,
+        "witness_paths": null,
+        "word": "1 -5 -6 -7 4 3 2",
+        "word_vec": [
+          1,
+          -5,
+          -6,
+          -7,
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 7,
+          "3": 16,
+          "4": 12,
+          "5": 4,
+          "6": 28,
+          "7": 14
+        },
+        "b_h_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 7,
+          "3": 16,
+          "4": 12,
+          "5": 4,
+          "6": 28,
+          "7": 14
+        },
+        "closed": true,
+        "decomp": [
+          6,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          4
+        ],
+        "index": 8,
+        "k": 7,
+        "min_chain_len": 1,
+        "n": 21,
+        "orbit_size": 7,
+        "ordinal_code": "Ø",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 3,
+          "neg_count": 0,
+          "run_count": 3,
+          "run_lengths": [
+            3,
+            3,
+            1
+          ],
+          "runs": [
+            [
+              4,
+              3,
+              2
+            ],
+            [
+              7,
+              6,
+              5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 70,
+        "s_h_size": 70,
+        "survivor_diagnostics": null,
+        "total_paths": 116,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            18,
+            19,
+            20,
+            15,
+            16,
+            17
+          ]
+        ],
+        "word": "1 4 3 2 7 6 5",
+        "word_vec": [
+          1,
+          4,
+          3,
+          2,
+          7,
+          6,
+          5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 7,
+          "6": 28,
+          "7": 14
+        },
+        "b_h_histogram": {
+          "0": 21,
+          "1": 14,
+          "2": 7,
+          "6": 28,
+          "7": 14
+        },
+        "closed": false,
+        "decomp": [
+          14
+        ],
+        "edge_diff_vector": null,
+        "index": 9,
+        "k": 7,
+        "min_chain_len": null,
+        "n": 21,
+        "orbit_size": 1,
+        "ordinal_code": "Ø",
+        "runs": {
+          "ap_seams": 7,
+          "max_run": 7,
+          "neg_count": 0,
+          "run_count": 1,
+          "run_lengths": [
+            7
+          ],
+          "runs": [
+            [
+              1,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2
+            ]
+          ]
+        },
+        "s_c_size": 42,
+        "s_h_size": 42,
+        "survivor_diagnostics": {
+          "bridge_component_sizes": [
+            42,
+            42
+          ],
+          "bridge_components_count": 2,
+          "comp_sc_size": 42,
+          "comp_sh_size": 42,
+          "min_b_c_from_sh": 6,
+          "min_b_c_in_sh": 6,
+          "min_b_h_from_sc": 6,
+          "min_b_h_in_sc": 6,
+          "min_chain_len_at_min_jump": 2,
+          "min_jump_between_sh_sc_comps": 5,
+          "min_jump_edge_diff_vector": [
+            1,
+            5,
+            2
+          ],
+          "min_jump_to_connect": 5,
+          "min_jump_witness_paths": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              20,
+              19,
+              18,
+              17,
+              16
+            ],
+            [
+              7,
+              6,
+              11,
+              10,
+              9,
+              8,
+              3,
+              4,
+              5,
+              0,
+              1,
+              2,
+              18,
+              19,
+              20,
+              15,
+              14,
+              13,
+              12,
+              17,
+              16
+            ]
+          ]
+        },
+        "total_paths": 84,
+        "witness_paths": null,
+        "word": "1 7 6 5 4 3 2",
+        "word_vec": [
+          1,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2
+        ]
+      }
+    ],
+    "survivor_orbits": 2,
+    "survivor_words": [
+      "1 -5 -6 -7 4 3 2",
+      "1 7 6 5 4 3 2"
+    ],
+    "survivor_words_count": 8,
+    "total_orbits": 9,
+    "total_words": 71
+  },
+  "k8_probe": {
+    "base_block_len": 3,
+    "chain_len_histogram": {
+      "1": 14,
+      "2": 14
+    },
+    "closed_m1": 14,
+    "closed_m2": 14,
+    "closed_m_ge3": 0,
+    "closed_orbits": 28,
+    "closed_words": 381,
+    "k": 8,
+    "max_b_endpoint": 5,
+    "max_jump": 4,
+    "n": 24,
+    "orbits": [
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 10,
+          "4": 14,
+          "5": 8,
+          "6": 10,
+          "7": 26,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 10,
+          "4": 14,
+          "5": 8,
+          "6": 10,
+          "7": 26,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          6,
+          6,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          5
+        ],
+        "index": 1,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 3,
+          "neg_count": 7,
+          "run_count": 4,
+          "run_lengths": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -5,
+              -6,
+              -7
+            ],
+            [
+              -2,
+              -3,
+              -4
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 82,
+        "s_h_size": 82,
+        "survivor_diagnostics": null,
+        "total_paths": 136,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            18,
+            19,
+            20,
+            15,
+            16,
+            17
+          ]
+        ],
+        "word": "1 -8 -5 -6 -7 -2 -3 -4",
+        "word_vec": [
+          1,
+          -8,
+          -5,
+          -6,
+          -7,
+          -2,
+          -3,
+          -4
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 18,
+          "4": 14,
+          "5": 10,
+          "6": 12,
+          "7": 26,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 18,
+          "4": 12,
+          "5": 12,
+          "6": 12,
+          "7": 26,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          5,
+          3
+        ],
+        "index": 2,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 32,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 3,
+          "max_run": 3,
+          "neg_count": 7,
+          "run_count": 5,
+          "run_lengths": [
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -5
+            ],
+            [
+              -2,
+              -3,
+              -4
+            ],
+            [
+              -6,
+              -7
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 92,
+        "s_h_size": 92,
+        "survivor_diagnostics": null,
+        "total_paths": 148,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            23,
+            22,
+            21,
+            20,
+            19,
+            18,
+            17,
+            9,
+            10,
+            11,
+            6,
+            7,
+            8,
+            3,
+            4,
+            5,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        ],
+        "word": "1 -8 -5 -2 -3 -4 -6 -7",
+        "word_vec": [
+          1,
+          -8,
+          -5,
+          -2,
+          -3,
+          -4,
+          -6,
+          -7
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 10,
+          "4": 14,
+          "5": 8,
+          "6": 10,
+          "7": 26,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 10,
+          "4": 14,
+          "5": 8,
+          "6": 10,
+          "7": 26,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          6,
+          6,
+          4
+        ],
+        "edge_diff_vector": [
+          4,
+          5
+        ],
+        "index": 3,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 32,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 3,
+          "max_run": 3,
+          "neg_count": 7,
+          "run_count": 5,
+          "run_lengths": [
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -3,
+              -4,
+              -5
+            ],
+            [
+              -2
+            ],
+            [
+              -6,
+              -7
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 82,
+        "s_h_size": 82,
+        "survivor_diagnostics": null,
+        "total_paths": 136,
+        "witness_paths": [
+          [
+            7,
+            6,
+            5,
+            4,
+            3,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            21,
+            20,
+            19,
+            18,
+            0,
+            1,
+            2,
+            23,
+            22
+          ]
+        ],
+        "word": "1 -8 -3 -4 -5 -2 -6 -7",
+        "word_vec": [
+          1,
+          -8,
+          -3,
+          -4,
+          -5,
+          -2,
+          -6,
+          -7
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 10,
+          "4": 14,
+          "5": 8,
+          "6": 10,
+          "7": 26,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 10,
+          "4": 14,
+          "5": 8,
+          "6": 10,
+          "7": 26,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          6,
+          6,
+          4
+        ],
+        "edge_diff_vector": [
+          4,
+          5
+        ],
+        "index": 4,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 2,
+          "max_run": 3,
+          "neg_count": 7,
+          "run_count": 6,
+          "run_lengths": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -2
+            ],
+            [
+              -6
+            ],
+            [
+              -3,
+              -4,
+              -5
+            ],
+            [
+              -7
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 82,
+        "s_h_size": 82,
+        "survivor_diagnostics": null,
+        "total_paths": 136,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            5,
+            6,
+            7,
+            8,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            12,
+            11,
+            10,
+            9,
+            14,
+            13
+          ]
+        ],
+        "word": "1 -8 -2 -6 -3 -4 -5 -7",
+        "word_vec": [
+          1,
+          -8,
+          -2,
+          -6,
+          -3,
+          -4,
+          -5,
+          -7
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 18,
+          "4": 14,
+          "5": 10,
+          "6": 12,
+          "7": 26,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 18,
+          "4": 14,
+          "5": 10,
+          "6": 12,
+          "7": 26,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          5,
+          3
+        ],
+        "index": 5,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 2,
+          "max_run": 3,
+          "neg_count": 7,
+          "run_count": 6,
+          "run_lengths": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -2
+            ],
+            [
+              -4,
+              -5,
+              -6
+            ],
+            [
+              -3
+            ],
+            [
+              -7
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 92,
+        "s_h_size": 92,
+        "survivor_diagnostics": null,
+        "total_paths": 148,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            23,
+            22,
+            21,
+            5,
+            4,
+            3,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            20,
+            19,
+            18,
+            17,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        ],
+        "word": "1 -8 -2 -4 -5 -6 -3 -7",
+        "word_vec": [
+          1,
+          -8,
+          -2,
+          -4,
+          -5,
+          -6,
+          -3,
+          -7
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 4,
+          "6": 16,
+          "7": 18,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 4,
+          "6": 16,
+          "7": 18,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          2,
+          4,
+          3
+        ],
+        "index": 6,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PP/PS/SS",
+        "runs": {
+          "ap_seams": 2,
+          "max_run": 3,
+          "neg_count": 6,
+          "run_count": 6,
+          "run_lengths": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -2
+            ],
+            [
+              -4,
+              -5,
+              -6
+            ],
+            [
+              3
+            ],
+            [
+              -7
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 54,
+        "s_h_size": 54,
+        "survivor_diagnostics": null,
+        "total_paths": 108,
+        "witness_paths": [
+          [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            3,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            20,
+            19,
+            18,
+            17,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          [
+            4,
+            5,
+            21,
+            22,
+            23,
+            0,
+            1,
+            2,
+            3,
+            11,
+            10,
+            9,
+            14,
+            13,
+            12,
+            17,
+            18,
+            19,
+            20,
+            8,
+            7,
+            6,
+            15,
+            16
+          ]
+        ],
+        "word": "1 -8 -2 -4 -5 -6 3 -7",
+        "word_vec": [
+          1,
+          -8,
+          -2,
+          -4,
+          -5,
+          -6,
+          3,
+          -7
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          2,
+          4,
+          3
+        ],
+        "index": 7,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 2,
+          "max_run": 3,
+          "neg_count": 6,
+          "run_count": 6,
+          "run_lengths": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -2
+            ],
+            [
+              -4
+            ],
+            [
+              3
+            ],
+            [
+              -5,
+              -6,
+              -7
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 56,
+        "s_h_size": 56,
+        "survivor_diagnostics": null,
+        "total_paths": 112,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            20,
+            19,
+            18,
+            17,
+            16
+          ],
+          [
+            4,
+            3,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            21,
+            22,
+            23,
+            2,
+            1,
+            0,
+            18,
+            19,
+            20,
+            15,
+            14,
+            13,
+            12,
+            17,
+            16
+          ]
+        ],
+        "word": "1 -8 -2 -4 3 -5 -6 -7",
+        "word_vec": [
+          1,
+          -8,
+          -2,
+          -4,
+          3,
+          -5,
+          -6,
+          -7
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 2,
+          "6": 8,
+          "7": 26,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 2,
+          "6": 8,
+          "7": 26,
+          "8": 18
+        },
+        "closed": false,
+        "decomp": [
+          16
+        ],
+        "edge_diff_vector": null,
+        "index": 8,
+        "k": 8,
+        "min_chain_len": null,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 5,
+          "max_run": 6,
+          "neg_count": 7,
+          "run_count": 3,
+          "run_lengths": [
+            6,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -2,
+              -3,
+              -4,
+              -5,
+              -6,
+              -7
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 52,
+        "s_h_size": 52,
+        "survivor_diagnostics": {
+          "bridge_component_sizes": [
+            52,
+            52
+          ],
+          "bridge_components_count": 2,
+          "comp_sc_size": 52,
+          "comp_sh_size": 52,
+          "min_b_c_from_sh": 6,
+          "min_b_c_in_sh": 6,
+          "min_b_h_from_sc": 6,
+          "min_b_h_in_sc": 6,
+          "min_chain_len_at_min_jump": 2,
+          "min_jump_between_sh_sc_comps": 5,
+          "min_jump_edge_diff_vector": [
+            2,
+            5,
+            2
+          ],
+          "min_jump_to_connect": 5,
+          "min_jump_witness_paths": [
+            [
+              0,
+              1,
+              2,
+              23,
+              22,
+              21,
+              20,
+              19,
+              18,
+              17,
+              16,
+              15,
+              14,
+              13,
+              12,
+              11,
+              10,
+              9,
+              8,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              7,
+              6,
+              11,
+              10,
+              9,
+              8,
+              3,
+              4,
+              5,
+              21,
+              22,
+              23,
+              2,
+              1,
+              0,
+              18,
+              19,
+              20,
+              15,
+              14,
+              13,
+              12,
+              17,
+              16
+            ]
+          ]
+        },
+        "total_paths": 104,
+        "witness_paths": null,
+        "word": "1 -8 -2 -3 -4 -5 -6 -7",
+        "word_vec": [
+          1,
+          -8,
+          -2,
+          -3,
+          -4,
+          -5,
+          -6,
+          -7
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          3,
+          4,
+          2
+        ],
+        "index": 9,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 3,
+          "max_run": 4,
+          "neg_count": 6,
+          "run_count": 5,
+          "run_lengths": [
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -2,
+              -3,
+              -4,
+              -5
+            ],
+            [
+              7
+            ],
+            [
+              -6
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 56,
+        "s_h_size": 56,
+        "survivor_diagnostics": null,
+        "total_paths": 112,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            18,
+            19,
+            20,
+            17,
+            16,
+            15,
+            14,
+            13
+          ],
+          [
+            4,
+            3,
+            8,
+            7,
+            6,
+            5,
+            21,
+            22,
+            23,
+            2,
+            1,
+            0,
+            15,
+            16,
+            17,
+            20,
+            19,
+            18,
+            12,
+            11,
+            10,
+            9,
+            14,
+            13
+          ]
+        ],
+        "word": "1 -8 -2 -3 -4 -5 7 -6",
+        "word_vec": [
+          1,
+          -8,
+          -2,
+          -3,
+          -4,
+          -5,
+          7,
+          -6
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          2,
+          4,
+          3
+        ],
+        "index": 10,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 2,
+          "max_run": 2,
+          "neg_count": 6,
+          "run_count": 6,
+          "run_lengths": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -2,
+              -3
+            ],
+            [
+              5
+            ],
+            [
+              -4
+            ],
+            [
+              -6,
+              -7
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 56,
+        "s_h_size": 56,
+        "survivor_diagnostics": null,
+        "total_paths": 112,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            20,
+            19,
+            18,
+            17,
+            16
+          ],
+          [
+            4,
+            3,
+            8,
+            7,
+            6,
+            5,
+            21,
+            22,
+            23,
+            2,
+            1,
+            0,
+            18,
+            19,
+            20,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            17,
+            16
+          ]
+        ],
+        "word": "1 -8 -2 -3 5 -4 -6 -7",
+        "word_vec": [
+          1,
+          -8,
+          -2,
+          -3,
+          5,
+          -4,
+          -6,
+          -7
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 4,
+          "6": 16,
+          "7": 18,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 4,
+          "6": 16,
+          "7": 18,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          2,
+          4,
+          2
+        ],
+        "index": 11,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 32,
+        "ordinal_code": "PP/PS/SS",
+        "runs": {
+          "ap_seams": 3,
+          "max_run": 3,
+          "neg_count": 6,
+          "run_count": 5,
+          "run_lengths": [
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              -2,
+              -3
+            ],
+            [
+              7
+            ],
+            [
+              -4,
+              -5,
+              -6
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 54,
+        "s_h_size": 54,
+        "survivor_diagnostics": null,
+        "total_paths": 108,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12
+          ],
+          [
+            4,
+            3,
+            8,
+            7,
+            6,
+            5,
+            21,
+            22,
+            23,
+            2,
+            1,
+            0,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            11,
+            10,
+            9,
+            14,
+            13,
+            12
+          ]
+        ],
+        "word": "1 -8 -2 -3 7 -4 -5 -6",
+        "word_vec": [
+          1,
+          -8,
+          -2,
+          -3,
+          7,
+          -4,
+          -5,
+          -6
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          3,
+          4,
+          2
+        ],
+        "index": 12,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 5,
+          "neg_count": 6,
+          "run_count": 4,
+          "run_lengths": [
+            5,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -8
+            ],
+            [
+              7
+            ],
+            [
+              -2,
+              -3,
+              -4,
+              -5,
+              -6
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 56,
+        "s_h_size": 56,
+        "survivor_diagnostics": null,
+        "total_paths": 112,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            18,
+            19,
+            20,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            17,
+            16,
+            15,
+            14,
+            13
+          ],
+          [
+            4,
+            3,
+            8,
+            7,
+            6,
+            5,
+            20,
+            19,
+            18,
+            21,
+            22,
+            23,
+            2,
+            1,
+            0,
+            15,
+            16,
+            17,
+            12,
+            11,
+            10,
+            9,
+            14,
+            13
+          ]
+        ],
+        "word": "1 -8 7 -2 -3 -4 -5 -6",
+        "word_vec": [
+          1,
+          -8,
+          7,
+          -2,
+          -3,
+          -4,
+          -5,
+          -6
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 4,
+          "6": 16,
+          "7": 20,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          2,
+          4,
+          3
+        ],
+        "index": 13,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 3,
+          "neg_count": 4,
+          "run_count": 4,
+          "run_lengths": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "runs": [
+            [
+              -7,
+              -8
+            ],
+            [
+              6
+            ],
+            [
+              -4,
+              -5
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        "s_c_size": 56,
+        "s_h_size": 56,
+        "survivor_diagnostics": null,
+        "total_paths": 112,
+        "witness_paths": [
+          [
+            1,
+            0,
+            23,
+            22,
+            21,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            20,
+            19,
+            18,
+            17,
+            16
+          ],
+          [
+            1,
+            0,
+            5,
+            4,
+            3,
+            2,
+            20,
+            19,
+            18,
+            23,
+            22,
+            21,
+            15,
+            14,
+            13,
+            12,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            17,
+            16
+          ]
+        ],
+        "word": "1 -7 -8 6 -4 -5 3 2",
+        "word_vec": [
+          1,
+          -7,
+          -8,
+          6,
+          -4,
+          -5,
+          3,
+          2
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 4,
+          "6": 16,
+          "7": 18,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 4,
+          "6": 16,
+          "7": 18,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          2,
+          4,
+          2
+        ],
+        "index": 14,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "PP/PS/SS",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 4,
+          "neg_count": 6,
+          "run_count": 4,
+          "run_lengths": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -7,
+              -8
+            ],
+            [
+              6
+            ],
+            [
+              -2,
+              -3,
+              -4,
+              -5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 54,
+        "s_h_size": 54,
+        "survivor_diagnostics": null,
+        "total_paths": 108,
+        "witness_paths": [
+          [
+            7,
+            6,
+            5,
+            4,
+            3,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21
+          ],
+          [
+            7,
+            6,
+            11,
+            10,
+            9,
+            8,
+            3,
+            4,
+            5,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            0,
+            1,
+            2,
+            20,
+            19,
+            18,
+            23,
+            22,
+            21
+          ]
+        ],
+        "word": "1 -7 -8 6 -2 -3 -4 -5",
+        "word_vec": [
+          1,
+          -7,
+          -8,
+          6,
+          -2,
+          -3,
+          -4,
+          -5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 2,
+          "6": 8,
+          "7": 26,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 2,
+          "6": 8,
+          "7": 26,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          3,
+          4,
+          2
+        ],
+        "index": 15,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 6,
+          "max_run": 6,
+          "neg_count": 2,
+          "run_count": 2,
+          "run_lengths": [
+            6,
+            2
+          ],
+          "runs": [
+            [
+              -7,
+              -8
+            ],
+            [
+              6,
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        "s_c_size": 52,
+        "s_h_size": 52,
+        "survivor_diagnostics": null,
+        "total_paths": 104,
+        "witness_paths": [
+          [
+            1,
+            0,
+            23,
+            22,
+            21,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            14,
+            13,
+            12,
+            11,
+            10
+          ],
+          [
+            1,
+            0,
+            5,
+            4,
+            3,
+            2,
+            20,
+            19,
+            18,
+            23,
+            22,
+            21,
+            15,
+            16,
+            17,
+            12,
+            13,
+            14,
+            9,
+            8,
+            7,
+            6,
+            11,
+            10
+          ]
+        ],
+        "word": "1 -7 -8 6 5 4 3 2",
+        "word_vec": [
+          1,
+          -7,
+          -8,
+          6,
+          5,
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 18,
+          "4": 12,
+          "5": 12,
+          "6": 12,
+          "7": 26,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 18,
+          "4": 12,
+          "5": 12,
+          "6": 12,
+          "7": 24,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          5
+        ],
+        "index": 16,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PP/PS/SS",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 3,
+          "neg_count": 4,
+          "run_count": 4,
+          "run_lengths": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -7
+            ],
+            [
+              -4,
+              -5,
+              -6
+            ],
+            [
+              8
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        "s_c_size": 90,
+        "s_h_size": 92,
+        "survivor_diagnostics": null,
+        "total_paths": 146,
+        "witness_paths": [
+          [
+            1,
+            0,
+            5,
+            4,
+            3,
+            2,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            23,
+            22,
+            21
+          ]
+        ],
+        "word": "1 -7 -4 -5 -6 8 3 2",
+        "word_vec": [
+          1,
+          -7,
+          -4,
+          -5,
+          -6,
+          8,
+          3,
+          2
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 10,
+          "3": 18,
+          "4": 20,
+          "5": 10,
+          "6": 18,
+          "7": 20,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 12,
+          "3": 12,
+          "4": 22,
+          "5": 14,
+          "6": 12,
+          "7": 26,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          6,
+          6,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          4
+        ],
+        "index": 17,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 32,
+        "ordinal_code": "PP/SS",
+        "runs": {
+          "ap_seams": 3,
+          "max_run": 3,
+          "neg_count": 4,
+          "run_count": 5,
+          "run_lengths": [
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -7
+            ],
+            [
+              -4
+            ],
+            [
+              8
+            ],
+            [
+              -5,
+              -6
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        "s_c_size": 98,
+        "s_h_size": 100,
+        "survivor_diagnostics": null,
+        "total_paths": 156,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            14,
+            13,
+            12,
+            17,
+            16,
+            15
+          ]
+        ],
+        "word": "1 -7 -4 8 -5 -6 3 2",
+        "word_vec": [
+          1,
+          -7,
+          -4,
+          8,
+          -5,
+          -6,
+          3,
+          2
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 18,
+          "4": 12,
+          "5": 12,
+          "6": 12,
+          "7": 24,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 18,
+          "4": 12,
+          "5": 12,
+          "6": 12,
+          "7": 24,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          5
+        ],
+        "index": 18,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "PS",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 3,
+          "neg_count": 7,
+          "run_count": 4,
+          "run_lengths": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -6,
+              -7,
+              -8
+            ],
+            [
+              -5
+            ],
+            [
+              -2,
+              -3,
+              -4
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 90,
+        "s_h_size": 90,
+        "survivor_diagnostics": null,
+        "total_paths": 144,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            21,
+            22,
+            23,
+            18,
+            17,
+            16,
+            15,
+            20,
+            19
+          ]
+        ],
+        "word": "1 -6 -7 -8 -5 -2 -3 -4",
+        "word_vec": [
+          1,
+          -6,
+          -7,
+          -8,
+          -5,
+          -2,
+          -3,
+          -4
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 2,
+          "6": 8,
+          "7": 24,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 2,
+          "6": 8,
+          "7": 24,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          16
+        ],
+        "edge_diff_vector": [
+          3,
+          4,
+          2
+        ],
+        "index": 19,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PS",
+        "runs": {
+          "ap_seams": 5,
+          "max_run": 4,
+          "neg_count": 7,
+          "run_count": 3,
+          "run_lengths": [
+            4,
+            3,
+            1
+          ],
+          "runs": [
+            [
+              -6,
+              -7,
+              -8
+            ],
+            [
+              -2,
+              -3,
+              -4,
+              -5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 50,
+        "s_h_size": 50,
+        "survivor_diagnostics": null,
+        "total_paths": 100,
+        "witness_paths": [
+          [
+            7,
+            8,
+            9,
+            10,
+            11,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            23,
+            22,
+            21,
+            20,
+            19
+          ],
+          [
+            8,
+            7,
+            6,
+            11,
+            10,
+            9,
+            14,
+            13,
+            12,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            21,
+            22,
+            23,
+            18,
+            17,
+            16,
+            15,
+            20,
+            19
+          ]
+        ],
+        "word": "1 -6 -7 -8 -2 -3 -4 -5",
+        "word_vec": [
+          1,
+          -6,
+          -7,
+          -8,
+          -2,
+          -3,
+          -4,
+          -5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 4,
+          "6": 16,
+          "7": 16,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 4,
+          "6": 16,
+          "7": 16,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          2,
+          4,
+          2
+        ],
+        "index": 20,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 4,
+        "ordinal_code": "PS",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 3,
+          "neg_count": 6,
+          "run_count": 4,
+          "run_lengths": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -6,
+              -7,
+              -8
+            ],
+            [
+              5
+            ],
+            [
+              -2,
+              -3,
+              -4
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 52,
+        "s_h_size": 52,
+        "survivor_diagnostics": null,
+        "total_paths": 104,
+        "witness_paths": [
+          [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            20,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          [
+            6,
+            7,
+            8,
+            3,
+            4,
+            5,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            0,
+            1,
+            2,
+            17,
+            16,
+            15,
+            20,
+            21,
+            22,
+            23,
+            18,
+            19
+          ]
+        ],
+        "word": "1 -6 -7 -8 5 -2 -3 -4",
+        "word_vec": [
+          1,
+          -6,
+          -7,
+          -8,
+          5,
+          -2,
+          -3,
+          -4
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 2,
+          "6": 8,
+          "7": 24,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 2,
+          "6": 8,
+          "7": 24,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          16
+        ],
+        "edge_diff_vector": [
+          3,
+          4,
+          3
+        ],
+        "index": 21,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "PS",
+        "runs": {
+          "ap_seams": 6,
+          "max_run": 5,
+          "neg_count": 3,
+          "run_count": 2,
+          "run_lengths": [
+            5,
+            3
+          ],
+          "runs": [
+            [
+              -6,
+              -7,
+              -8
+            ],
+            [
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        "s_c_size": 50,
+        "s_h_size": 50,
+        "survivor_diagnostics": null,
+        "total_paths": 100,
+        "witness_paths": [
+          [
+            7,
+            6,
+            5,
+            4,
+            3,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            2,
+            1,
+            0,
+            23,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          [
+            7,
+            6,
+            11,
+            10,
+            9,
+            8,
+            3,
+            4,
+            5,
+            0,
+            1,
+            2,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            21,
+            20,
+            19,
+            18,
+            23,
+            22
+          ]
+        ],
+        "word": "1 -6 -7 -8 5 4 3 2",
+        "word_vec": [
+          1,
+          -6,
+          -7,
+          -8,
+          5,
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 26,
+          "4": 14,
+          "5": 18,
+          "6": 14,
+          "7": 24,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 26,
+          "4": 14,
+          "5": 18,
+          "6": 14,
+          "7": 24,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          5
+        ],
+        "index": 22,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "PS",
+        "runs": {
+          "ap_seams": 2,
+          "max_run": 2,
+          "neg_count": 7,
+          "run_count": 6,
+          "run_lengths": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -6
+            ],
+            [
+              -3
+            ],
+            [
+              -7,
+              -8
+            ],
+            [
+              -2
+            ],
+            [
+              -4,
+              -5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 106,
+        "s_h_size": 106,
+        "survivor_diagnostics": null,
+        "total_paths": 162,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            21,
+            22,
+            23,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            20,
+            19
+          ]
+        ],
+        "word": "1 -6 -3 -7 -8 -2 -4 -5",
+        "word_vec": [
+          1,
+          -6,
+          -3,
+          -7,
+          -8,
+          -2,
+          -4,
+          -5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 4,
+          "6": 16,
+          "7": 16,
+          "8": 20
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 4,
+          "6": 16,
+          "7": 16,
+          "8": 20
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          2,
+          4,
+          2
+        ],
+        "index": 23,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "PS",
+        "runs": {
+          "ap_seams": 2,
+          "max_run": 2,
+          "neg_count": 6,
+          "run_count": 6,
+          "run_lengths": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              -6
+            ],
+            [
+              3
+            ],
+            [
+              -7,
+              -8
+            ],
+            [
+              -2
+            ],
+            [
+              -4,
+              -5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 52,
+        "s_h_size": 52,
+        "survivor_diagnostics": null,
+        "total_paths": 104,
+        "witness_paths": [
+          [
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            2,
+            1,
+            0,
+            23,
+            22,
+            21,
+            20,
+            19,
+            18
+          ],
+          [
+            10,
+            9,
+            14,
+            13,
+            12,
+            11,
+            3,
+            4,
+            5,
+            21,
+            22,
+            23,
+            0,
+            1,
+            2,
+            17,
+            16,
+            15,
+            6,
+            7,
+            8,
+            20,
+            19,
+            18
+          ]
+        ],
+        "word": "1 -6 3 -7 -8 -2 -4 -5",
+        "word_vec": [
+          1,
+          -6,
+          3,
+          -7,
+          -8,
+          -2,
+          -4,
+          -5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 2,
+          "6": 8,
+          "7": 24,
+          "8": 18
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 2,
+          "6": 8,
+          "7": 24,
+          "8": 18
+        },
+        "closed": true,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": [
+          2,
+          4,
+          3
+        ],
+        "index": 24,
+        "k": 8,
+        "min_chain_len": 2,
+        "n": 24,
+        "orbit_size": 4,
+        "ordinal_code": "PS",
+        "runs": {
+          "ap_seams": 6,
+          "max_run": 4,
+          "neg_count": 4,
+          "run_count": 2,
+          "run_lengths": [
+            4,
+            4
+          ],
+          "runs": [
+            [
+              -5,
+              -6,
+              -7,
+              -8
+            ],
+            [
+              4,
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        "s_c_size": 50,
+        "s_h_size": 50,
+        "survivor_diagnostics": null,
+        "total_paths": 100,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            23,
+            22,
+            21,
+            20,
+            19
+          ],
+          [
+            4,
+            3,
+            8,
+            7,
+            6,
+            5,
+            0,
+            1,
+            2,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            21,
+            22,
+            23,
+            18,
+            17,
+            16,
+            15,
+            20,
+            19
+          ]
+        ],
+        "word": "1 -5 -6 -7 -8 4 3 2",
+        "word_vec": [
+          1,
+          -5,
+          -6,
+          -7,
+          -8,
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 32,
+          "4": 40,
+          "5": 16,
+          "6": 8,
+          "7": 32,
+          "8": 16
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 32,
+          "4": 40,
+          "5": 16,
+          "6": 8,
+          "7": 32,
+          "8": 16
+        },
+        "closed": true,
+        "decomp": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          5
+        ],
+        "index": 25,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 4,
+        "ordinal_code": "Ø",
+        "runs": {
+          "ap_seams": 4,
+          "max_run": 3,
+          "neg_count": 0,
+          "run_count": 4,
+          "run_lengths": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              4,
+              3,
+              2
+            ],
+            [
+              5
+            ],
+            [
+              8,
+              7,
+              6
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 136,
+        "s_h_size": 136,
+        "survivor_diagnostics": null,
+        "total_paths": 192,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            21,
+            22,
+            23,
+            18,
+            17,
+            16,
+            15,
+            20,
+            19
+          ]
+        ],
+        "word": "1 4 3 2 5 8 7 6",
+        "word_vec": [
+          1,
+          4,
+          3,
+          2,
+          5,
+          8,
+          7,
+          6
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 8,
+          "4": 14,
+          "5": 8,
+          "6": 2,
+          "7": 32,
+          "8": 16
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 8,
+          "4": 14,
+          "5": 8,
+          "6": 2,
+          "7": 32,
+          "8": 16
+        },
+        "closed": true,
+        "decomp": [
+          12,
+          4
+        ],
+        "edge_diff_vector": [
+          4,
+          5
+        ],
+        "index": 26,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 16,
+        "ordinal_code": "Ø",
+        "runs": {
+          "ap_seams": 5,
+          "max_run": 4,
+          "neg_count": 0,
+          "run_count": 3,
+          "run_lengths": [
+            4,
+            3,
+            1
+          ],
+          "runs": [
+            [
+              4,
+              3,
+              2
+            ],
+            [
+              8,
+              7,
+              6,
+              5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 78,
+        "s_h_size": 78,
+        "survivor_diagnostics": null,
+        "total_paths": 128,
+        "witness_paths": [
+          [
+            4,
+            3,
+            2,
+            1,
+            0,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            21,
+            22,
+            23,
+            18,
+            17,
+            16,
+            15,
+            20,
+            19
+          ]
+        ],
+        "word": "1 4 3 2 8 7 6 5",
+        "word_vec": [
+          1,
+          4,
+          3,
+          2,
+          8,
+          7,
+          6,
+          5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 48,
+          "4": 60,
+          "5": 24,
+          "6": 12,
+          "7": 32,
+          "8": 16
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 48,
+          "4": 60,
+          "5": 24,
+          "6": 12,
+          "7": 32,
+          "8": 16
+        },
+        "closed": true,
+        "decomp": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          5
+        ],
+        "index": 27,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "Ø",
+        "runs": {
+          "ap_seams": 2,
+          "max_run": 2,
+          "neg_count": 0,
+          "run_count": 6,
+          "run_lengths": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              4
+            ],
+            [
+              7
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              8
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 180,
+        "s_h_size": 180,
+        "survivor_diagnostics": null,
+        "total_paths": 240,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            15,
+            14,
+            13,
+            12,
+            17,
+            16
+          ]
+        ],
+        "word": "1 4 7 3 2 8 6 5",
+        "word_vec": [
+          1,
+          4,
+          7,
+          3,
+          2,
+          8,
+          6,
+          5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 64,
+          "4": 80,
+          "5": 32,
+          "6": 16,
+          "7": 32,
+          "8": 16
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 64,
+          "4": 80,
+          "5": 32,
+          "6": 16,
+          "7": 32,
+          "8": 16
+        },
+        "closed": true,
+        "decomp": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          5
+        ],
+        "index": 28,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 8,
+        "ordinal_code": "Ø",
+        "runs": {
+          "ap_seams": 1,
+          "max_run": 2,
+          "neg_count": 0,
+          "run_count": 7,
+          "run_lengths": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              4
+            ],
+            [
+              8
+            ],
+            [
+              6
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              7
+            ],
+            [
+              5
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 224,
+        "s_h_size": 224,
+        "survivor_diagnostics": null,
+        "total_paths": 288,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            21,
+            22,
+            23,
+            15,
+            14,
+            13,
+            12,
+            20,
+            19,
+            18,
+            17,
+            16
+          ]
+        ],
+        "word": "1 4 8 6 3 2 7 5",
+        "word_vec": [
+          1,
+          4,
+          8,
+          6,
+          3,
+          2,
+          7,
+          5
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 96,
+          "4": 120,
+          "5": 48,
+          "6": 24,
+          "7": 32,
+          "8": 16
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "3": 96,
+          "4": 120,
+          "5": 48,
+          "6": 24,
+          "7": 32,
+          "8": 16
+        },
+        "closed": true,
+        "decomp": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "edge_diff_vector": [
+          3,
+          5
+        ],
+        "index": 29,
+        "k": 8,
+        "min_chain_len": 1,
+        "n": 24,
+        "orbit_size": 1,
+        "ordinal_code": "Ø",
+        "runs": {
+          "ap_seams": 0,
+          "max_run": 1,
+          "neg_count": 0,
+          "run_count": 8,
+          "run_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "runs": [
+            [
+              6
+            ],
+            [
+              3
+            ],
+            [
+              8
+            ],
+            [
+              5
+            ],
+            [
+              2
+            ],
+            [
+              7
+            ],
+            [
+              4
+            ],
+            [
+              1
+            ]
+          ]
+        },
+        "s_c_size": 312,
+        "s_h_size": 312,
+        "survivor_diagnostics": null,
+        "total_paths": 384,
+        "witness_paths": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            21,
+            22,
+            23,
+            12,
+            11,
+            10,
+            9,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13
+          ]
+        ],
+        "word": "1 6 3 8 5 2 7 4",
+        "word_vec": [
+          1,
+          6,
+          3,
+          8,
+          5,
+          2,
+          7,
+          4
+        ]
+      },
+      {
+        "b_c_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "7": 32,
+          "8": 16
+        },
+        "b_h_histogram": {
+          "0": 24,
+          "1": 16,
+          "2": 8,
+          "7": 32,
+          "8": 16
+        },
+        "closed": false,
+        "decomp": [
+          8,
+          8
+        ],
+        "edge_diff_vector": null,
+        "index": 30,
+        "k": 8,
+        "min_chain_len": null,
+        "n": 24,
+        "orbit_size": 1,
+        "ordinal_code": "Ø",
+        "runs": {
+          "ap_seams": 8,
+          "max_run": 8,
+          "neg_count": 0,
+          "run_count": 1,
+          "run_lengths": [
+            8
+          ],
+          "runs": [
+            [
+              1,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2
+            ]
+          ]
+        },
+        "s_c_size": 48,
+        "s_h_size": 48,
+        "survivor_diagnostics": {
+          "bridge_component_sizes": [
+            48,
+            48
+          ],
+          "bridge_components_count": 2,
+          "comp_sc_size": 48,
+          "comp_sh_size": 48,
+          "min_b_c_from_sh": 7,
+          "min_b_c_in_sh": 7,
+          "min_b_h_from_sc": 7,
+          "min_b_h_in_sc": 7,
+          "min_chain_len_at_min_jump": 2,
+          "min_jump_between_sh_sc_comps": 6,
+          "min_jump_edge_diff_vector": [
+            1,
+            6,
+            2
+          ],
+          "min_jump_to_connect": 6,
+          "min_jump_witness_paths": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              23,
+              22,
+              21,
+              20,
+              19
+            ],
+            [
+              10,
+              9,
+              14,
+              13,
+              12,
+              11,
+              6,
+              7,
+              8,
+              3,
+              4,
+              5,
+              0,
+              1,
+              2,
+              21,
+              22,
+              23,
+              18,
+              17,
+              16,
+              15,
+              20,
+              19
+            ]
+          ]
+        },
+        "total_paths": 96,
+        "witness_paths": null,
+        "word": "1 8 7 6 5 4 3 2",
+        "word_vec": [
+          1,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2
+        ]
+      }
+    ],
+    "survivor_orbits": 2,
+    "survivor_words": [
+      "1 -8 -2 -3 -4 -5 -6 -7",
+      "1 8 7 6 5 4 3 2"
+    ],
+    "survivor_words_count": 17,
+    "total_orbits": 30,
+    "total_words": 398
+  }
+}

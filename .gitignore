@@ -1,0 +1,9 @@
+/research/
+/rust/target/
+/review/target/
+/.lake/
+*.olean
+*.ilean
+*.log
+.env
+.env.*

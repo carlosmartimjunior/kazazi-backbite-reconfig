@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Builds Lean · Kazazi</title>
+<style>
+  :root{color-scheme:dark;font:16px system-ui;background:#121817;color:#f3f7f4}
+  body{margin:0} main{max-width:1000px;margin:auto;padding:clamp(18px,5vw,54px)}
+  h1{font-size:clamp(2.4rem,7vw,4.4rem);letter-spacing:-.06em;margin:0 0 .6rem}
+  h2{font-size:1.2rem;margin:0 0 1rem} p{line-height:1.5}
+  .muted{color:#a9bcb3} .label{color:#a9bcb3;font-size:.85rem;display:block}
+  .kicker{color:#7ee5a9;font-size:.8rem;font-weight:700;letter-spacing:.12em}
+  .card{border:1px solid #344640;background:#1b2421;border-radius:14px;padding:1.25rem;margin:1rem 0}
+  .numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem}
+  .numbers strong{display:block;font-size:1.8rem;font-variant-numeric:tabular-nums}
+  progress{appearance:none;width:100%;height:13px;border:0;border-radius:12px;overflow:hidden;margin:1rem 0;background:#344640}
+  progress::-webkit-progress-bar{background:#344640}
+  progress::-webkit-progress-value{background:#7ee5a9}
+  progress::-moz-progress-bar{background:#7ee5a9}
+  select{max-width:100%;background:#202d27;color:inherit;border:1px solid #586e62;border-radius:8px;padding:.65rem;margin:.4rem 0}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.65rem .45rem;border-bottom:1px solid #344640;overflow-wrap:anywhere}
+  th:last-child,td:last-child{text-align:right}
+  .error{color:#ffb5ae} code{overflow-wrap:anywhere}
+  .stages{list-style:none;margin:0;padding:0}
+  .stages li{padding:.85rem 0;border-bottom:1px solid #344640}
+  .stageHeader{display:flex;justify-content:space-between;gap:1rem}
+  .stages progress{height:8px;margin:.5rem 0 .25rem}
+  @media(max-width:520px){.card{padding:.85rem} table{font-size:.8rem}}
+</style>
+<main>
+  <p class="kicker">KAZAZI</p>
+  <h1>Builds Lean</h1>
+  <p class="muted" id="connection" role="status">Conectando ao monitor local…</p>
+  <label class="label" for="build">Build</label>
+  <select id="build"><option value="">Seguir o mais recente</option></select>
+  <section class="card" id="summary" hidden>
+    <h2 id="state"></h2>
+    <div class="numbers">
+      <div><span class="label">Módulos verificados</span><strong id="done"></strong></div>
+      <div><span class="label">Restam na lista oficial</span><strong id="remaining"></strong></div>
+      <div><span class="label">Tempo registrado no build</span><strong id="elapsed"></strong></div>
+      <div><span class="label">Estimativa para os módulos restantes</span><strong id="eta"></strong></div>
+    </div>
+    <progress id="progress" aria-label="Módulos verificados"></progress>
+    <p id="resume"></p>
+    <p class="error" id="failureDetail"></p>
+    <p class="muted" id="etaDetail"></p>
+    <p class="muted" id="info"></p>
+  </section>
+  <section class="card" id="stageCard" hidden>
+    <h2>Progresso por etapa</h2>
+    <ul class="stages" id="stageList"></ul>
+    <p class="muted" id="audits"></p>
+  </section>
+  <section class="card" id="current" hidden>
+    <p class="kicker">MÓDULO NO LOG</p>
+    <h2 id="moduleName"></h2>
+    <div class="numbers">
+      <div><span class="label">Tempo desde o início registrado</span><strong id="moduleElapsed"></strong></div>
+      <div><span class="label">Progresso estimado</span><strong id="modulePercent"></strong></div>
+    </div>
+    <progress id="moduleProgress" aria-label="Progresso estimado do módulo"></progress>
+    <p class="muted" id="moduleDetail"></p>
+  </section>
+  <section class="card" id="memory" hidden>
+    <h2>Memória RAM</h2>
+    <div class="numbers">
+      <div><span class="label">Em uso / total</span><strong id="memoryUsed"></strong></div>
+      <div><span class="label">Disponível</span><strong id="memoryAvailable"></strong></div>
+      <div><span class="label">Pico residente do Lean</span><strong id="leanMemory"></strong></div>
+    </div>
+    <progress id="memoryProgress" aria-label="Proporção de RAM em uso no sistema"></progress>
+    <p class="muted" id="memoryDetail"></p>
+  </section>
+  <section class="card" id="history" hidden>
+    <h2>Últimos módulos verificados</h2>
+    <table><thead><tr><th>Módulo</th><th>Tempo</th></tr></thead><tbody id="rows"></tbody></table>
+  </section>
+</main>
+<script>
+  const field = id => document.getElementById(id)
+  const select = field('build')
+  const format = new Intl.DateTimeFormat('pt-BR', {dateStyle:'short',timeStyle:'medium'})
+  const seconds = new Intl.NumberFormat('pt-BR', {maximumFractionDigits:2})
+  const duration = total => {
+    const minutes = Math.floor(total / 60)
+    return minutes >= 60 ? Math.floor(minutes/60) + ' h ' + minutes%60 + ' min' :
+      minutes ? minutes + ' min ' + Math.floor(total%60) + ' s' : seconds.format(total) + ' s'
+  }
+  let latest
+  const gib = bytes => seconds.format(bytes / 1024 ** 3) + ' GiB'
+  const stateText = {
+    running:'Em execução', failed:'Falhou', interrupted:'Interrompido',
+    complete:'Compilação e Two-Star concluídos', compiled:'Compilação concluída',
+    unknown:'Sem confirmação recente'
+  }
+  function recentTiming(build, stage) {
+    const samples = build.completed.filter(row => row.stage === stage).slice(-8)
+      .map(row => row.seconds).sort((a,b) => a-b)
+    const count = samples.length
+    if (count < 3) return null
+    function quantile(q) {
+      const position = (count - 1) * q
+      const left = Math.floor(position)
+      return samples[left] + (position - left) *
+        (samples[Math.ceil(position)] - samples[left])
+    }
+    return {count, median:quantile(.5), low:quantile(.25), high:quantile(.75)}
+  }
+  const range = (low, high) => duration(low) + ' – ' + duration(high)
+  function renderStages(build, elapsed) {
+    let low = 0, high = 0, covered = 0
+    const currentStage = build.activeStage
+    field('stageList').replaceChildren(...build.stages.map(stage => {
+      const remaining = stage.total - stage.done
+      const timing = recentTiming(build, stage.id)
+      const item = document.createElement('li')
+      const header = document.createElement('div')
+      header.className = 'stageHeader'
+      const name = document.createElement('strong')
+      name.textContent = stage.label
+      const count = document.createElement('span')
+      count.textContent = stage.done + ' / ' + stage.total
+      header.append(name, count)
+      const progress = document.createElement('progress')
+      progress.max = stage.total
+      progress.value = stage.done
+      progress.setAttribute('aria-label', stage.label)
+      const detail = document.createElement('div')
+      detail.className = 'muted'
+      if (!remaining) detail.textContent = 'Concluída'
+      else if (!timing) detail.textContent = 'Previsão disponível após três módulos desta etapa.'
+      else {
+        const deduction = currentStage === stage.id && build.state === 'running' ? elapsed ?? 0 : 0
+        const lower = timing.low * remaining - Math.min(deduction, .95 * timing.low)
+        const upper = timing.high * remaining - Math.min(deduction, .95 * timing.high)
+        low += lower
+        high += upper
+        covered += remaining
+        detail.textContent = range(lower, upper) + ' restantes · ' + timing.count + ' amostras'
+      }
+      item.append(header, progress, detail)
+      return item
+    }))
+    const outstanding = build.remaining.length
+    field('eta').textContent = !outstanding ? 'Concluídos' : covered ? range(low, high) : 'Aguardando'
+    const coverage = covered === outstanding ? '' :
+      'Estimativa parcial para ' + covered + ' de ' + outstanding + ' módulos. '
+    field('etaDetail').textContent = outstanding ? coverage +
+      'Faixa pelos quartis dos últimos oito tempos de cada etapa. Exclui pausas futuras e auditorias.' : ''
+    field('audits').textContent = 'Two-Star · ' + (build.twoStar ? 'Aceitou' : 'Sem resultado no log') +
+      '  |  Axiomas · ' + (build.axioms ? 'Auditoria aprovada' : 'Sem resultado no log')
+  }
+  function renderMemory(memory, lean) {
+    const used = memory.total - memory.available
+    field('memory').hidden = false
+    field('memoryUsed').textContent = gib(used) + ' / ' + gib(memory.total)
+    field('memoryAvailable').textContent = gib(memory.available)
+    field('memoryProgress').max = memory.total
+    field('memoryProgress').value = used
+    field('leanMemory').textContent = lean ? gib(lean.peakRss) : '—'
+    field('memoryDetail').textContent = lean ? 'Processo Lean ' + lean.pid + ' · amostra de ' +
+      format.format(new Date(lean.sampledAt)) : 'Sem amostra recente de RAM do Lean para este build.'
+  }
+  function renderModule(build, timing, elapsed) {
+    field('current').hidden = !build.startedModule
+    if (!build.startedModule) return
+    const median = timing?.median
+    field('moduleName').textContent = build.startedModule
+    field('moduleElapsed').textContent = elapsed === null ? 'Sem horário' : duration(elapsed)
+    const percent = elapsed === null || !median || build.state !== 'running' ? null :
+      Math.min(95, Math.floor(100 * elapsed / median))
+    field('modulePercent').textContent = percent === null ? '—' : '≈ ' + percent + '%'
+    field('moduleProgress').hidden = percent === null
+    field('moduleProgress').max = 100
+    field('moduleProgress').value = percent ?? 0
+    field('moduleDetail').textContent = build.state !== 'running' ?
+      'Sem amostra recente que confirme a execução deste módulo.' : percent === null ?
+      'A barra usa o horário do início e pelo menos três módulos recentes da mesma etapa.' :
+      elapsed >= median ? 'O tempo já passou da mediana dos módulos recentes. Aguardando confirmação do Lean.' :
+      'Estimativa pelo tempo dos módulos recentes. O Lean confirma a conclusão no log.'
+  }
+  function render(data) {
+    const selected = select.value
+    const build = data.builds.find(row => row.id === selected) || data.builds[0]
+    select.replaceChildren(new Option('Seguir o mais recente', ''), ...data.builds.map(row =>
+      new Option(row.name + ' · ' + row.completed.length + '/' + data.expected, row.id)))
+    select.value = selected
+    field('connection').textContent = (build ? 'Atualizado às ' : 'Aguardando um build · ') + format.format(new Date(data.observed))
+    field('summary').hidden = !build
+    field('stageCard').hidden = !build
+    field('current').hidden = true
+    field('history').hidden = !build?.completed.length
+    renderMemory(data.memory, build?.leanMemory)
+    if (!build) return
+    const done = build.completed.length
+    field('state').textContent = stateText[build.state]
+    field('state').classList.toggle('error', Boolean(build.failure))
+    field('done').textContent = done + ' / ' + data.expected
+    field('remaining').textContent = build.remaining.length
+    field('elapsed').textContent = duration(build.completed.reduce((sum, row) => sum + row.seconds, 0))
+    const elapsed = build.startedAt ? Math.max(0, (Date.parse(data.observed) - Date.parse(build.startedAt)) / 1000) : null
+    renderStages(build, elapsed)
+    renderModule(build, recentTiming(build, build.activeStage), elapsed)
+    field('progress').max = data.expected
+    field('progress').value = done
+    field('resume').textContent = 'Último verificado · ' + (build.lastVerified || 'Nenhum') +
+      '  |  Ponto de retomada · ' + (build.remaining[0] || 'Todos os módulos verificados')
+    field('failureDetail').textContent = build.failure || ''
+    field('info').textContent = build.twoStar || 'Último registro · ' + format.format(new Date(build.updated))
+    field('rows').replaceChildren(...build.completed.slice(-8).reverse().map(row => {
+      const tr = document.createElement('tr')
+      for (const value of [row.name, seconds.format(row.seconds) + ' s']) {
+        tr.insertCell().textContent = value
+      }
+      return tr
+    }))
+  }
+  select.addEventListener('change', () => { if (latest) render(latest) })
+  async function refresh() {
+    try {
+      const response = await fetch('/status')
+      if (!response.ok) throw new Error()
+      latest = await response.json()
+      render(latest)
+    } catch {
+      field('connection').textContent = 'Monitor indisponível. Nova tentativa em 5 s.'
+    } finally {
+      setTimeout(refresh, 5000)
+    }
+  }
+  refresh()
+</script>

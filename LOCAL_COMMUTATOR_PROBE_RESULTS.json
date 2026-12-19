@@ -1,0 +1,4384 @@
+{
+  "front1_reverse_exact_law": [
+    {
+      "beta0": {
+        "all_deep_ok": true,
+        "deep_depths": [
+          10,
+          10,
+          10,
+          11,
+          10,
+          10
+        ],
+        "deep_pols": "+--+++",
+        "margin": 4,
+        "match_size": 14,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "R0",
+            "T0"
+          ],
+          [
+            "L1",
+            "R0"
+          ],
+          [
+            "B1",
+            "T1"
+          ],
+          [
+            "T1",
+            "R1"
+          ],
+          [
+            "R1",
+            "L0"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "A3",
+            "S3"
+          ],
+          [
+            "R3",
+            "L2"
+          ],
+          [
+            "A4",
+            "B4"
+          ],
+          [
+            "L5",
+            "L3"
+          ],
+          [
+            "A5",
+            "S5"
+          ],
+          [
+            "T5",
+            "B5"
+          ]
+        ],
+        "near_j1_ok": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        "u_s": 4,
+        "u_s_before_match": 18,
+        "unmatched_s": [
+          "L2",
+          "L4",
+          "S4",
+          "R5"
+        ]
+      },
+      "deep_hits": 0,
+      "df_l0": 5,
+      "df_s0": 9,
+      "f_count": 84,
+      "formula_2k_k1": 84,
+      "inductive_d7": {
+        "all_deep_ok": true,
+        "deep_depths": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "deep_pols": "+---++",
+        "margin": 2,
+        "match_size": 12,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "R0",
+            "T0"
+          ],
+          [
+            "L1",
+            "R0"
+          ],
+          [
+            "B1",
+            "T1"
+          ],
+          [
+            "T1",
+            "R1"
+          ],
+          [
+            "R1",
+            "L0"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "B3",
+            "L2"
+          ],
+          [
+            "L5",
+            "L3"
+          ],
+          [
+            "A5",
+            "S5"
+          ],
+          [
+            "T5",
+            "B5"
+          ]
+        ],
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 3,
+          "goal": "W",
+          "open": [
+            "L0",
+            "S0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L0",
+              "bt": 5,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "S0",
+              "bt": 6,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "B0"
+            },
+            {
+              "active": "A0",
+              "bt": 7,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "S1"
+            },
+            {
+              "active": "L1",
+              "bt": 6,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 5,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            },
+            {
+              "active": "L3",
+              "bt": 4,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "R4"
+            },
+            {
+              "active": "L4",
+              "bt": 3,
+              "cut": [
+                "L0",
+                "R5"
+              ],
+              "pivot": "R5"
+            }
+          ],
+          "steps_count": 7
+        },
+        "u_s": 6,
+        "u_s_before_match": 18,
+        "unmatched_s": [
+          "L2",
+          "R3",
+          "L4",
+          "S4",
+          "A4",
+          "R5"
+        ]
+      },
+      "inductive_full": {
+        "all_deep_ok": true,
+        "deep_depths": [
+          7,
+          7,
+          7,
+          8,
+          7,
+          7
+        ],
+        "deep_pols": "+--+++",
+        "margin": 5,
+        "match_size": 15,
+        "u_s": 3,
+        "u_s_before_match": 18,
+        "unmatched_s": [
+          "L2",
+          "S4",
+          "R5"
+        ]
+      },
+      "k": 6,
+      "l0_f_partners": [
+        "L1",
+        "T2",
+        "S3",
+        "T4",
+        "L5"
+      ],
+      "n": 36,
+      "s0_f_partners": [
+        "S1",
+        "T2",
+        "R2",
+        "L3",
+        "S3",
+        "T3",
+        "T4",
+        "R4",
+        "S5"
+      ]
+    },
+    {
+      "beta0": {
+        "all_deep_ok": true,
+        "deep_depths": [
+          11,
+          11,
+          11,
+          11,
+          12,
+          11,
+          11
+        ],
+        "deep_pols": "+---+++",
+        "margin": 6,
+        "match_size": 19,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "R0",
+            "T0"
+          ],
+          [
+            "L1",
+            "R0"
+          ],
+          [
+            "B1",
+            "T1"
+          ],
+          [
+            "T1",
+            "R1"
+          ],
+          [
+            "R1",
+            "L0"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "T2",
+            "R2"
+          ],
+          [
+            "B3",
+            "T3"
+          ],
+          [
+            "R3",
+            "L2"
+          ],
+          [
+            "A4",
+            "B4"
+          ],
+          [
+            "R4",
+            "L3"
+          ],
+          [
+            "L5",
+            "R4"
+          ],
+          [
+            "T5",
+            "B5"
+          ],
+          [
+            "L6",
+            "R5"
+          ],
+          [
+            "A6",
+            "S6"
+          ],
+          [
+            "T6",
+            "B6"
+          ],
+          [
+            "R6",
+            "T6"
+          ]
+        ],
+        "near_j1_ok": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "u_s": 3,
+        "u_s_before_match": 22,
+        "unmatched_s": [
+          "L2",
+          "S5",
+          "A5"
+        ]
+      },
+      "deep_hits": 0,
+      "df_l0": 6,
+      "df_s0": 10,
+      "f_count": 112,
+      "formula_2k_k1": 112,
+      "inductive_d7": {
+        "all_deep_ok": false,
+        "deep_depths": [
+          7,
+          7,
+          7,
+          7,
+          99
+        ],
+        "deep_pols": "+---X",
+        "margin": -999,
+        "match_size": 0,
+        "matched_pairs": [],
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "L0",
+            "S0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L0",
+              "bt": 6,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "S0",
+              "bt": 7,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "B0"
+            },
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "S1"
+            },
+            {
+              "active": "L1",
+              "bt": 7,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 6,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            },
+            {
+              "active": "L3",
+              "bt": 5,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "R4"
+            },
+            {
+              "active": "L4",
+              "bt": 4,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "R5"
+            }
+          ],
+          "steps_count": 7
+        },
+        "u_s": 29,
+        "u_s_before_match": 29,
+        "unmatched_s": []
+      },
+      "inductive_full": {
+        "all_deep_ok": true,
+        "deep_depths": [
+          7,
+          7,
+          7,
+          7,
+          8,
+          7,
+          7
+        ],
+        "deep_pols": "+---+++",
+        "margin": 6,
+        "match_size": 19,
+        "u_s": 3,
+        "u_s_before_match": 22,
+        "unmatched_s": [
+          "L2",
+          "A5",
+          "R6"
+        ]
+      },
+      "k": 7,
+      "l0_f_partners": [
+        "L1",
+        "T2",
+        "S3",
+        "S4",
+        "T5",
+        "L6"
+      ],
+      "n": 42,
+      "s0_f_partners": [
+        "S1",
+        "R2",
+        "L3",
+        "S3",
+        "T3",
+        "L4",
+        "S4",
+        "T4",
+        "R5",
+        "S6"
+      ]
+    },
+    {
+      "beta0": {
+        "all_deep_ok": true,
+        "deep_depths": [
+          12,
+          12,
+          12,
+          12,
+          13,
+          13,
+          12,
+          12
+        ],
+        "deep_pols": "+----+++",
+        "margin": 4,
+        "match_size": 20,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "R0",
+            "T0"
+          ],
+          [
+            "L1",
+            "R0"
+          ],
+          [
+            "B1",
+            "T1"
+          ],
+          [
+            "T1",
+            "R1"
+          ],
+          [
+            "R1",
+            "L0"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "T2",
+            "R2"
+          ],
+          [
+            "B3",
+            "T3"
+          ],
+          [
+            "R3",
+            "L2"
+          ],
+          [
+            "S4",
+            "A4"
+          ],
+          [
+            "R4",
+            "L3"
+          ],
+          [
+            "A5",
+            "S5"
+          ],
+          [
+            "L6",
+            "R5"
+          ],
+          [
+            "T6",
+            "S3"
+          ],
+          [
+            "L7",
+            "R6"
+          ],
+          [
+            "A7",
+            "S7"
+          ],
+          [
+            "T7",
+            "B7"
+          ],
+          [
+            "R7",
+            "T7"
+          ]
+        ],
+        "near_j1_ok": [
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "u_s": 6,
+        "u_s_before_match": 26,
+        "unmatched_s": [
+          "L2",
+          "L4",
+          "B4",
+          "R5",
+          "S6",
+          "A6"
+        ]
+      },
+      "deep_hits": 0,
+      "df_l0": 6,
+      "df_s0": 11,
+      "f_count": 136,
+      "formula_2k_k1": 144,
+      "inductive_d7": {
+        "all_deep_ok": true,
+        "deep_depths": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "deep_pols": "+----+++",
+        "margin": 4,
+        "match_size": 20,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "R0",
+            "T0"
+          ],
+          [
+            "L1",
+            "R0"
+          ],
+          [
+            "B1",
+            "T1"
+          ],
+          [
+            "T1",
+            "R1"
+          ],
+          [
+            "R1",
+            "L0"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "T2",
+            "R2"
+          ],
+          [
+            "B3",
+            "T3"
+          ],
+          [
+            "R3",
+            "L2"
+          ],
+          [
+            "S4",
+            "A4"
+          ],
+          [
+            "R4",
+            "L3"
+          ],
+          [
+            "A5",
+            "S5"
+          ],
+          [
+            "L6",
+            "R5"
+          ],
+          [
+            "T6",
+            "R4"
+          ],
+          [
+            "L7",
+            "R6"
+          ],
+          [
+            "A7",
+            "S7"
+          ],
+          [
+            "T7",
+            "B7"
+          ],
+          [
+            "R7",
+            "T7"
+          ]
+        ],
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 5,
+          "goal": "W",
+          "open": [
+            "L0",
+            "S0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L0",
+              "bt": 7,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "S0",
+              "bt": 8,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "B0"
+            },
+            {
+              "active": "A0",
+              "bt": 9,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "S1"
+            },
+            {
+              "active": "L1",
+              "bt": 8,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 7,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            },
+            {
+              "active": "L3",
+              "bt": 6,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "R4"
+            },
+            {
+              "active": "L4",
+              "bt": 5,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "R5"
+            }
+          ],
+          "steps_count": 7
+        },
+        "u_s": 6,
+        "u_s_before_match": 26,
+        "unmatched_s": [
+          "L2",
+          "L4",
+          "B4",
+          "R5",
+          "S6",
+          "A6"
+        ]
+      },
+      "inductive_full": {
+        "all_deep_ok": true,
+        "deep_depths": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "deep_pols": "+----+++",
+        "margin": 4,
+        "match_size": 20,
+        "u_s": 6,
+        "u_s_before_match": 26,
+        "unmatched_s": [
+          "L2",
+          "B4",
+          "R4",
+          "R5",
+          "A6",
+          "R7"
+        ]
+      },
+      "k": 8,
+      "l0_f_partners": [
+        "L1",
+        "T2",
+        "S3",
+        "S5",
+        "T6",
+        "L7"
+      ],
+      "n": 48,
+      "s0_f_partners": [
+        "S1",
+        "R2",
+        "L3",
+        "S3",
+        "T3",
+        "T4",
+        "L5",
+        "S5",
+        "T5",
+        "R6",
+        "S7"
+      ]
+    }
+  ],
+  "front2_k7_hard_orbits": [
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": {
+        "deep_pols": "+-+++--",
+        "df_t": 14,
+        "dp_s": 3,
+        "margin": 6,
+        "max_deep_depth": 6,
+        "s": "R6",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "T3",
+                "R3"
+              ],
+              "pivot": "T3"
+            },
+            {
+              "active": "B0",
+              "bt": 8,
+              "cut": [
+                "L0",
+                "R6"
+              ],
+              "pivot": "R6"
+            },
+            {
+              "active": "R3",
+              "bt": 7,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "L2"
+            },
+            {
+              "active": "L0",
+              "bt": 6,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "L5"
+            },
+            {
+              "active": "R4",
+              "bt": 5,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "L3"
+            },
+            {
+              "active": "R2",
+              "bt": 4,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "L1"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "T3",
+        "u_s": 6
+      },
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "deep_pols": "+-+++--",
+        "df_s": 11,
+        "df_t": 14,
+        "dp_s": 3,
+        "m_edges_s": 27,
+        "margin": 7,
+        "match_size": 15,
+        "matched_pairs": [
+          [
+            "A0",
+            "B0"
+          ],
+          [
+            "L1",
+            "T6"
+          ],
+          [
+            "S1",
+            "R2"
+          ],
+          [
+            "B1",
+            "T1"
+          ],
+          [
+            "R1",
+            "L6"
+          ],
+          [
+            "A2",
+            "S2"
+          ],
+          [
+            "T2",
+            "B2"
+          ],
+          [
+            "L3",
+            "R4"
+          ],
+          [
+            "A3",
+            "S3"
+          ],
+          [
+            "A4",
+            "S4"
+          ],
+          [
+            "T4",
+            "B4"
+          ],
+          [
+            "S5",
+            "A5"
+          ],
+          [
+            "B5",
+            "T5"
+          ],
+          [
+            "R5",
+            "A1"
+          ],
+          [
+            "S6",
+            "A6"
+          ]
+        ],
+        "max_deep_depth": 6,
+        "near_j1_ok": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "s": "R6",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "T3",
+                "R3"
+              ],
+              "pivot": "T3"
+            },
+            {
+              "active": "B0",
+              "bt": 8,
+              "cut": [
+                "L0",
+                "R6"
+              ],
+              "pivot": "R6"
+            },
+            {
+              "active": "R3",
+              "bt": 7,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "L2"
+            },
+            {
+              "active": "L0",
+              "bt": 6,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "L5"
+            },
+            {
+              "active": "R4",
+              "bt": 5,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "L3"
+            },
+            {
+              "active": "R2",
+              "bt": 4,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "L1"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "T3",
+        "u_s": 5,
+        "u_s_before_match": 20,
+        "unmatched_s": [
+          "S0",
+          "T0",
+          "L5",
+          "L6",
+          "B6"
+        ]
+      },
+      "deep_hits": 0,
+      "delta_m": 27,
+      "f_count": 135,
+      "k": 7,
+      "max_df": 14,
+      "n": 42,
+      "name": "k7-#01",
+      "passing_ordered_pairs": 124,
+      "word": "1 -7 -2 -3 -4 -5 -6"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": {
+        "deep_pols": "+FF+---",
+        "df_t": 14,
+        "dp_s": 3,
+        "margin": 7,
+        "max_deep_depth": 5,
+        "s": "R4",
+        "sample_witness": {
+          "dir": "C->H",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "B0",
+              "bt": 7,
+              "cut": [
+                "R4",
+                "R5"
+              ],
+              "pivot": "R4"
+            },
+            {
+              "active": "A0",
+              "bt": 7,
+              "cut": [
+                "L1",
+                "R2"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L1",
+              "bt": 6,
+              "cut": [
+                "R0",
+                "R6"
+              ],
+              "pivot": "R0"
+            },
+            {
+              "active": "R6",
+              "bt": 5,
+              "cut": [
+                "L0",
+                "L4"
+              ],
+              "pivot": "L0"
+            },
+            {
+              "active": "L4",
+              "bt": 4,
+              "cut": [
+                "L2",
+                "R3"
+              ],
+              "pivot": "R3"
+            }
+          ],
+          "steps_count": 5
+        },
+        "t": "R2",
+        "u_s": 5
+      },
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "deep_pols": "++++++-",
+        "df_s": 14,
+        "df_t": 14,
+        "dp_s": 2,
+        "m_edges_s": 25,
+        "margin": 9,
+        "match_size": 14,
+        "matched_pairs": [
+          [
+            "A0",
+            "S0"
+          ],
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "R0",
+            "T0"
+          ],
+          [
+            "A1",
+            "B1"
+          ],
+          [
+            "A2",
+            "B2"
+          ],
+          [
+            "L3",
+            "L1"
+          ],
+          [
+            "A3",
+            "B3"
+          ],
+          [
+            "T4",
+            "B4"
+          ],
+          [
+            "R4",
+            "T4"
+          ],
+          [
+            "S5",
+            "L5"
+          ],
+          [
+            "A5",
+            "S5"
+          ],
+          [
+            "T5",
+            "B5"
+          ],
+          [
+            "B6",
+            "T6"
+          ],
+          [
+            "T6",
+            "R6"
+          ]
+        ],
+        "max_deep_depth": 7,
+        "near_j1_ok": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "near_j3_ok": [
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "s": "S4",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "B0",
+              "bt": 8,
+              "cut": [
+                "L4",
+                "S4"
+              ],
+              "pivot": "S4"
+            },
+            {
+              "active": "L4",
+              "bt": 7,
+              "cut": [
+                "L0",
+                "R6"
+              ],
+              "pivot": "L0"
+            },
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "L6",
+                "S6"
+              ],
+              "pivot": "S6"
+            },
+            {
+              "active": "R6",
+              "bt": 7,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "R0"
+            },
+            {
+              "active": "L6",
+              "bt": 6,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "L1",
+              "bt": 5,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 4,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            }
+          ],
+          "steps_count": 7
+        },
+        "t": "S6",
+        "u_s": 4,
+        "u_s_before_match": 18,
+        "unmatched_s": [
+          "L0",
+          "R3",
+          "L5",
+          "R5"
+        ]
+      },
+      "deep_hits": 64,
+      "delta_m": 13,
+      "f_count": 250,
+      "k": 7,
+      "max_df": 28,
+      "n": 42,
+      "name": "k7-#02",
+      "passing_ordered_pairs": 100,
+      "word": "1 -7 -2 -3 -4 6 -5"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": {
+        "deep_pols": "-++FF--",
+        "df_t": 14,
+        "dp_s": 2,
+        "margin": 9,
+        "max_deep_depth": 6,
+        "s": "S1",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "B0",
+              "bt": 7,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "L6"
+            },
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "S1"
+            },
+            {
+              "active": "R5",
+              "bt": 7,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "L1",
+              "bt": 6,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 5,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            },
+            {
+              "active": "L3",
+              "bt": 4,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "R4"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L6",
+        "u_s": 4
+      },
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          6,
+          6,
+          6,
+          0,
+          0,
+          6,
+          6
+        ],
+        "deep_pols": "-++FF--",
+        "df_s": 19,
+        "df_t": 14,
+        "dp_s": 2,
+        "m_edges_s": 20,
+        "margin": 9,
+        "match_size": 11,
+        "matched_pairs": [
+          [
+            "L0",
+            "S0"
+          ],
+          [
+            "S0",
+            "A0"
+          ],
+          [
+            "B0",
+            "T0"
+          ],
+          [
+            "T1",
+            "B1"
+          ],
+          [
+            "A2",
+            "B2"
+          ],
+          [
+            "S5",
+            "A5"
+          ],
+          [
+            "B5",
+            "T5"
+          ],
+          [
+            "R5",
+            "R1"
+          ],
+          [
+            "S6",
+            "R4"
+          ],
+          [
+            "B6",
+            "T6"
+          ],
+          [
+            "T6",
+            "R6"
+          ]
+        ],
+        "max_deep_depth": 6,
+        "near_j1_ok": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "s": "S1",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "B0",
+              "bt": 7,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "L6"
+            },
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "S1"
+            },
+            {
+              "active": "R5",
+              "bt": 7,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "L1",
+              "bt": 6,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 5,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            },
+            {
+              "active": "L3",
+              "bt": 4,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "R4"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L6",
+        "u_s": 4,
+        "u_s_before_match": 15,
+        "unmatched_s": [
+          "R0",
+          "R1",
+          "L2",
+          "R2"
+        ]
+      },
+      "deep_hits": 64,
+      "delta_m": 13,
+      "f_count": 248,
+      "k": 7,
+      "max_df": 28,
+      "n": 42,
+      "name": "k7-#03",
+      "passing_ordered_pairs": 100,
+      "word": "1 -7 6 -2 -3 -4 -5"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": null,
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          7,
+          0,
+          0,
+          6,
+          7,
+          7,
+          7
+        ],
+        "deep_pols": "+FF+---",
+        "df_s": 19,
+        "df_t": 15,
+        "dp_s": 2,
+        "m_edges_s": 20,
+        "margin": 12,
+        "match_size": 13,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "R0",
+            "T0"
+          ],
+          [
+            "A3",
+            "B3"
+          ],
+          [
+            "R3",
+            "L0"
+          ],
+          [
+            "S4",
+            "A4"
+          ],
+          [
+            "B4",
+            "T4"
+          ],
+          [
+            "R4",
+            "A1"
+          ],
+          [
+            "S5",
+            "A5"
+          ],
+          [
+            "B5",
+            "T5"
+          ],
+          [
+            "T5",
+            "R5"
+          ],
+          [
+            "L6",
+            "S6"
+          ],
+          [
+            "S6",
+            "A2"
+          ],
+          [
+            "B6",
+            "T6"
+          ]
+        ],
+        "max_deep_depth": 7,
+        "near_j1_ok": [
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "s": "S0",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "L0",
+            "S0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "S0",
+              "bt": 8,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "B0"
+            },
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "L5"
+            },
+            {
+              "active": "L0",
+              "bt": 7,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "L3"
+            },
+            {
+              "active": "R2",
+              "bt": 7,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "L1"
+            },
+            {
+              "active": "R4",
+              "bt": 6,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "S1",
+              "bt": 5,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "L1"
+            },
+            {
+              "active": "L2",
+              "bt": 4,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            }
+          ],
+          "steps_count": 7
+        },
+        "t": "L5",
+        "u_s": 2,
+        "u_s_before_match": 15,
+        "unmatched_s": [
+          "L3",
+          "R6"
+        ]
+      },
+      "deep_hits": 64,
+      "delta_m": 13,
+      "f_count": 256,
+      "k": 7,
+      "max_df": 28,
+      "n": 42,
+      "name": "k7-#04",
+      "passing_ordered_pairs": 88,
+      "word": "1 -6 -7 5 -2 -3 -4"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": {
+        "deep_pols": "++FF---",
+        "df_t": 12,
+        "dp_s": 2,
+        "margin": 9,
+        "max_deep_depth": 6,
+        "s": "S0",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "L0",
+            "S0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "S0",
+              "bt": 8,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "B0"
+            },
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "L6"
+            },
+            {
+              "active": "R5",
+              "bt": 7,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "R0"
+            },
+            {
+              "active": "L0",
+              "bt": 6,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "L1",
+              "bt": 5,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 4,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L6",
+        "u_s": 2
+      },
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          6,
+          6,
+          0,
+          0,
+          6,
+          6,
+          6
+        ],
+        "deep_pols": "++FF---",
+        "df_s": 18,
+        "df_t": 12,
+        "dp_s": 2,
+        "m_edges_s": 21,
+        "margin": 9,
+        "match_size": 14,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "R0",
+            "T0"
+          ],
+          [
+            "L1",
+            "R2"
+          ],
+          [
+            "A1",
+            "S1"
+          ],
+          [
+            "S4",
+            "A4"
+          ],
+          [
+            "B4",
+            "T4"
+          ],
+          [
+            "R4",
+            "L5"
+          ],
+          [
+            "S5",
+            "A5"
+          ],
+          [
+            "B5",
+            "T5"
+          ],
+          [
+            "R5",
+            "R0"
+          ],
+          [
+            "S6",
+            "R3"
+          ],
+          [
+            "B6",
+            "T6"
+          ],
+          [
+            "T6",
+            "R6"
+          ],
+          [
+            "R6",
+            "L0"
+          ]
+        ],
+        "max_deep_depth": 6,
+        "near_j1_ok": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "s": "S0",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "L0",
+            "S0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "S0",
+              "bt": 8,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "B0"
+            },
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "L6"
+            },
+            {
+              "active": "R5",
+              "bt": 7,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "R0"
+            },
+            {
+              "active": "L0",
+              "bt": 6,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "L1",
+              "bt": 5,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 4,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L6",
+        "u_s": 2,
+        "u_s_before_match": 16,
+        "unmatched_s": [
+          "R1",
+          "L5"
+        ]
+      },
+      "deep_hits": 32,
+      "delta_m": 13,
+      "f_count": 188,
+      "k": 7,
+      "max_df": 28,
+      "n": 42,
+      "name": "k7-#05",
+      "passing_ordered_pairs": 108,
+      "word": "1 -6 -7 5 4 3 2"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": {
+        "deep_pols": "++----+",
+        "df_t": 16,
+        "dp_s": 2,
+        "margin": 4,
+        "max_deep_depth": 6,
+        "s": "S1",
+        "sample_witness": {
+          "dir": "C->H",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "A0",
+              "bt": 7,
+              "cut": [
+                "L2",
+                "R3"
+              ],
+              "pivot": "L2"
+            },
+            {
+              "active": "R3",
+              "bt": 6,
+              "cut": [
+                "L4",
+                "R5"
+              ],
+              "pivot": "L4"
+            },
+            {
+              "active": "B0",
+              "bt": 7,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "S1"
+            },
+            {
+              "active": "L1",
+              "bt": 6,
+              "cut": [
+                "R0",
+                "R4"
+              ],
+              "pivot": "R0"
+            },
+            {
+              "active": "R4",
+              "bt": 5,
+              "cut": [
+                "L5",
+                "R6"
+              ],
+              "pivot": "L5"
+            },
+            {
+              "active": "R5",
+              "bt": 4,
+              "cut": [
+                "R1",
+                "L6"
+              ],
+              "pivot": "L6"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L2",
+        "u_s": 11
+      },
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "deep_pols": "++----+",
+        "df_s": 9,
+        "df_t": 16,
+        "dp_s": 2,
+        "m_edges_s": 30,
+        "margin": 6,
+        "match_size": 14,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "T1",
+            "B1"
+          ],
+          [
+            "R1",
+            "T1"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "T2",
+            "R2"
+          ],
+          [
+            "L3",
+            "R5"
+          ],
+          [
+            "S3",
+            "A3"
+          ],
+          [
+            "B3",
+            "T3"
+          ],
+          [
+            "R3",
+            "L4"
+          ],
+          [
+            "B4",
+            "A4"
+          ],
+          [
+            "B5",
+            "A5"
+          ],
+          [
+            "S6",
+            "L6"
+          ],
+          [
+            "T6",
+            "B6"
+          ]
+        ],
+        "max_deep_depth": 6,
+        "near_j1_ok": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "s": "S1",
+        "sample_witness": {
+          "dir": "C->H",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "A0",
+              "bt": 7,
+              "cut": [
+                "L2",
+                "R3"
+              ],
+              "pivot": "L2"
+            },
+            {
+              "active": "R3",
+              "bt": 6,
+              "cut": [
+                "L4",
+                "R5"
+              ],
+              "pivot": "L4"
+            },
+            {
+              "active": "B0",
+              "bt": 7,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "S1"
+            },
+            {
+              "active": "L1",
+              "bt": 6,
+              "cut": [
+                "R0",
+                "R4"
+              ],
+              "pivot": "R0"
+            },
+            {
+              "active": "R4",
+              "bt": 5,
+              "cut": [
+                "L5",
+                "R6"
+              ],
+              "pivot": "L5"
+            },
+            {
+              "active": "R5",
+              "bt": 4,
+              "cut": [
+                "R1",
+                "L6"
+              ],
+              "pivot": "L6"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L2",
+        "u_s": 9,
+        "u_s_before_match": 23,
+        "unmatched_s": [
+          "L0",
+          "S0",
+          "A0",
+          "R0",
+          "R2",
+          "T4",
+          "R4",
+          "L5",
+          "A6"
+        ]
+      },
+      "deep_hits": 0,
+      "delta_m": 25,
+      "f_count": 153,
+      "k": 7,
+      "max_df": 16,
+      "n": 42,
+      "name": "k7-#06",
+      "passing_ordered_pairs": 120,
+      "word": "1 -5 -6 -7 -2 -3 -4"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": {
+        "deep_pols": "+++----",
+        "df_t": 14,
+        "dp_s": 2,
+        "margin": 6,
+        "max_deep_depth": 6,
+        "s": "S0",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "L0",
+            "S0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "S0",
+              "bt": 8,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "B0"
+            },
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "L5"
+            },
+            {
+              "active": "R4",
+              "bt": 7,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "R0"
+            },
+            {
+              "active": "L0",
+              "bt": 6,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "L1",
+              "bt": 5,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 4,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L5",
+        "u_s": 7
+      },
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "deep_pols": "+++----",
+        "df_s": 10,
+        "df_t": 14,
+        "dp_s": 2,
+        "m_edges_s": 29,
+        "margin": 7,
+        "match_size": 16,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "L1",
+            "S4"
+          ],
+          [
+            "S1",
+            "L4"
+          ],
+          [
+            "A1",
+            "B1"
+          ],
+          [
+            "S2",
+            "L6"
+          ],
+          [
+            "A2",
+            "B2"
+          ],
+          [
+            "R2",
+            "S6"
+          ],
+          [
+            "S3",
+            "L0"
+          ],
+          [
+            "B3",
+            "A3"
+          ],
+          [
+            "B4",
+            "T4"
+          ],
+          [
+            "R4",
+            "R0"
+          ],
+          [
+            "S5",
+            "A5"
+          ],
+          [
+            "B5",
+            "T5"
+          ],
+          [
+            "T5",
+            "R5"
+          ],
+          [
+            "S6",
+            "A6"
+          ],
+          [
+            "B6",
+            "T6"
+          ]
+        ],
+        "max_deep_depth": 6,
+        "near_j1_ok": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "s": "S0",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "L0",
+            "S0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "S0",
+              "bt": 8,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "B0"
+            },
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "L5"
+            },
+            {
+              "active": "R4",
+              "bt": 7,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "R0"
+            },
+            {
+              "active": "L0",
+              "bt": 6,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "L1",
+              "bt": 5,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 4,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L5",
+        "u_s": 6,
+        "u_s_before_match": 22,
+        "unmatched_s": [
+          "R0",
+          "R1",
+          "R3",
+          "L4",
+          "L6",
+          "R6"
+        ]
+      },
+      "deep_hits": 32,
+      "delta_m": 24,
+      "f_count": 186,
+      "k": 7,
+      "max_df": 17,
+      "n": 42,
+      "name": "k7-#07",
+      "passing_ordered_pairs": 68,
+      "word": "1 -5 -6 -7 4 3 2"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": null,
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          7,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7
+        ],
+        "deep_pols": "+++---+",
+        "df_s": 10,
+        "df_t": 17,
+        "dp_s": 3,
+        "m_edges_s": 28,
+        "margin": 6,
+        "match_size": 12,
+        "matched_pairs": [
+          [
+            "A0",
+            "B0"
+          ],
+          [
+            "T1",
+            "B1"
+          ],
+          [
+            "A2",
+            "S2"
+          ],
+          [
+            "T2",
+            "B2"
+          ],
+          [
+            "S3",
+            "A3"
+          ],
+          [
+            "B3",
+            "T3"
+          ],
+          [
+            "B4",
+            "T4"
+          ],
+          [
+            "T4",
+            "R4"
+          ],
+          [
+            "S5",
+            "A5"
+          ],
+          [
+            "B5",
+            "T5"
+          ],
+          [
+            "A6",
+            "S6"
+          ],
+          [
+            "T6",
+            "B6"
+          ]
+        ],
+        "max_deep_depth": 7,
+        "near_j1_ok": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "s": "L1",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "L4",
+            "S4"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L4",
+              "bt": 6,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "R5"
+            },
+            {
+              "active": "S4",
+              "bt": 7,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "A0"
+            },
+            {
+              "active": "B0",
+              "bt": 7,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "L1"
+            },
+            {
+              "active": "R0",
+              "bt": 6,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "L3"
+            },
+            {
+              "active": "R2",
+              "bt": 6,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "L1"
+            },
+            {
+              "active": "L6",
+              "bt": 5,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "S1",
+              "bt": 4,
+              "cut": [
+                "B0",
+                "L1"
+              ],
+              "pivot": "L1"
+            }
+          ],
+          "steps_count": 7
+        },
+        "t": "S4",
+        "u_s": 9,
+        "u_s_before_match": 21,
+        "unmatched_s": [
+          "L0",
+          "S0",
+          "T0",
+          "A1",
+          "R1",
+          "L3",
+          "R4",
+          "L5",
+          "R6"
+        ]
+      },
+      "deep_hits": 0,
+      "delta_m": 24,
+      "f_count": 171,
+      "k": 7,
+      "max_df": 17,
+      "n": 42,
+      "name": "k7-#08",
+      "passing_ordered_pairs": 168,
+      "word": "1 4 3 2 7 6 5"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": null,
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "deep_pols": "++---++",
+        "df_s": 10,
+        "df_t": 10,
+        "dp_s": 2,
+        "m_edges_s": 29,
+        "margin": 3,
+        "match_size": 16,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "L1",
+            "R0"
+          ],
+          [
+            "A1",
+            "S1"
+          ],
+          [
+            "T1",
+            "B1"
+          ],
+          [
+            "R1",
+            "T1"
+          ],
+          [
+            "L2",
+            "L5"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "T2",
+            "R2"
+          ],
+          [
+            "B3",
+            "T3"
+          ],
+          [
+            "R3",
+            "L2"
+          ],
+          [
+            "B4",
+            "T4"
+          ],
+          [
+            "L5",
+            "L1"
+          ],
+          [
+            "A5",
+            "S5"
+          ],
+          [
+            "T5",
+            "B5"
+          ],
+          [
+            "T6",
+            "T5"
+          ]
+        ],
+        "max_deep_depth": 7,
+        "near_j1_ok": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "s": "S0",
+        "sample_witness": {
+          "dir": "C->H",
+          "final_beta": null,
+          "final_bt": 4,
+          "goal": "W",
+          "open": [
+            "L3",
+            "S3"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L3",
+              "bt": 6,
+              "cut": [
+                "L1",
+                "R2"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "S3",
+              "bt": 7,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "A0"
+            },
+            {
+              "active": "L1",
+              "bt": 6,
+              "cut": [
+                "R0",
+                "L6"
+              ],
+              "pivot": "R0"
+            },
+            {
+              "active": "B0",
+              "bt": 7,
+              "cut": [
+                "L0",
+                "S0"
+              ],
+              "pivot": "S0"
+            },
+            {
+              "active": "L0",
+              "bt": 6,
+              "cut": [
+                "L5",
+                "R6"
+              ],
+              "pivot": "R6"
+            },
+            {
+              "active": "L6",
+              "bt": 5,
+              "cut": [
+                "L4",
+                "R5"
+              ],
+              "pivot": "R5"
+            },
+            {
+              "active": "L4",
+              "bt": 4,
+              "cut": [
+                "L2",
+                "R3"
+              ],
+              "pivot": "R3"
+            }
+          ],
+          "steps_count": 7
+        },
+        "t": "S3",
+        "u_s": 6,
+        "u_s_before_match": 22,
+        "unmatched_s": [
+          "R0",
+          "R4",
+          "S5",
+          "L6",
+          "A6",
+          "R6"
+        ]
+      },
+      "deep_hits": 0,
+      "delta_m": 31,
+      "f_count": 112,
+      "k": 7,
+      "max_df": 10,
+      "n": 42,
+      "name": "k7-#09",
+      "passing_ordered_pairs": 112,
+      "word": "1 7 6 5 4 3 2"
+    }
+  ],
+  "front2_k8_prototypes": [
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": null,
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6
+        ],
+        "deep_pols": "---+----",
+        "df_s": 21,
+        "df_t": 21,
+        "dp_s": 2,
+        "m_edges_s": 24,
+        "margin": 15,
+        "match_size": 11,
+        "matched_pairs": [
+          [
+            "B0",
+            "T0"
+          ],
+          [
+            "B1",
+            "A1"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "T2",
+            "R2"
+          ],
+          [
+            "T3",
+            "B3"
+          ],
+          [
+            "R3",
+            "T3"
+          ],
+          [
+            "B4",
+            "A4"
+          ],
+          [
+            "B5",
+            "A5"
+          ],
+          [
+            "B6",
+            "A6"
+          ],
+          [
+            "S7",
+            "A7"
+          ],
+          [
+            "B7",
+            "T7"
+          ]
+        ],
+        "max_deep_depth": 7,
+        "near_j1_ok": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "s": "S3",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 5,
+          "goal": "W",
+          "open": [
+            "L3",
+            "S3"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L3",
+              "bt": 7,
+              "cut": [
+                "R6",
+                "L7"
+              ],
+              "pivot": "R6"
+            },
+            {
+              "active": "S3",
+              "bt": 8,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "A0"
+            },
+            {
+              "active": "L7",
+              "bt": 7,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "B0",
+              "bt": 7,
+              "cut": [
+                "L0",
+                "R7"
+              ],
+              "pivot": "L0"
+            },
+            {
+              "active": "R7",
+              "bt": 6,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "L4"
+            },
+            {
+              "active": "L3",
+              "bt": 5,
+              "cut": [
+                "A0",
+                "S3"
+              ],
+              "pivot": "S3"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L0",
+        "u_s": 5,
+        "u_s_before_match": 16,
+        "unmatched_s": [
+          "R2",
+          "T5",
+          "R5",
+          "T6",
+          "R6"
+        ]
+      },
+      "deep_hits": 0,
+      "delta_m": 26,
+      "f_count": 336,
+      "k": 8,
+      "max_df": 21,
+      "n": 48,
+      "name": "k8-4C4",
+      "passing_ordered_pairs": 352,
+      "word": "1 6 3 8 5 2 7 4"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": null,
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "deep_pols": "+----+++",
+        "df_s": 11,
+        "df_t": 11,
+        "dp_s": 2,
+        "m_edges_s": 34,
+        "margin": 4,
+        "match_size": 20,
+        "matched_pairs": [
+          [
+            "T0",
+            "B0"
+          ],
+          [
+            "R0",
+            "T0"
+          ],
+          [
+            "L1",
+            "R0"
+          ],
+          [
+            "B1",
+            "T1"
+          ],
+          [
+            "T1",
+            "R1"
+          ],
+          [
+            "R1",
+            "L0"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "T2",
+            "R2"
+          ],
+          [
+            "B3",
+            "T3"
+          ],
+          [
+            "R3",
+            "L2"
+          ],
+          [
+            "S4",
+            "A4"
+          ],
+          [
+            "R4",
+            "L3"
+          ],
+          [
+            "A5",
+            "S5"
+          ],
+          [
+            "L6",
+            "R5"
+          ],
+          [
+            "T6",
+            "R4"
+          ],
+          [
+            "L7",
+            "R6"
+          ],
+          [
+            "A7",
+            "S7"
+          ],
+          [
+            "T7",
+            "B7"
+          ],
+          [
+            "R7",
+            "T7"
+          ]
+        ],
+        "max_deep_depth": 7,
+        "near_j1_ok": [
+          false,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "s": "S0",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 5,
+          "goal": "W",
+          "open": [
+            "L0",
+            "S0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L0",
+              "bt": 7,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "S0",
+              "bt": 8,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "B0"
+            },
+            {
+              "active": "A0",
+              "bt": 9,
+              "cut": [
+                "L1",
+                "S1"
+              ],
+              "pivot": "S1"
+            },
+            {
+              "active": "L1",
+              "bt": 8,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "R2"
+            },
+            {
+              "active": "L2",
+              "bt": 7,
+              "cut": [
+                "R3",
+                "L4"
+              ],
+              "pivot": "R3"
+            },
+            {
+              "active": "L3",
+              "bt": 6,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "R4"
+            },
+            {
+              "active": "L4",
+              "bt": 5,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "R5"
+            }
+          ],
+          "steps_count": 7
+        },
+        "t": "S1",
+        "u_s": 6,
+        "u_s_before_match": 26,
+        "unmatched_s": [
+          "L2",
+          "L4",
+          "B4",
+          "R5",
+          "S6",
+          "A6"
+        ]
+      },
+      "deep_hits": 0,
+      "delta_m": 36,
+      "f_count": 136,
+      "k": 8,
+      "max_df": 11,
+      "n": 48,
+      "name": "k8-rev",
+      "passing_ordered_pairs": 160,
+      "word": "1 8 7 6 5 4 3 2"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": {
+        "deep_pols": "FFFF---F",
+        "df_t": 17,
+        "dp_s": 2,
+        "margin": 12,
+        "max_deep_depth": 6,
+        "s": "T5",
+        "sample_witness": {
+          "dir": "C->H",
+          "final_beta": null,
+          "final_bt": 5,
+          "goal": "W",
+          "open": [
+            "L2",
+            "R3"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L2",
+              "bt": 8,
+              "cut": [
+                "A4",
+                "B4"
+              ],
+              "pivot": "B4"
+            },
+            {
+              "active": "R3",
+              "bt": 7,
+              "cut": [
+                "L4",
+                "R5"
+              ],
+              "pivot": "L4"
+            },
+            {
+              "active": "A4",
+              "bt": 8,
+              "cut": [
+                "B5",
+                "T5"
+              ],
+              "pivot": "T5"
+            },
+            {
+              "active": "R5",
+              "bt": 7,
+              "cut": [
+                "L6",
+                "R7"
+              ],
+              "pivot": "L6"
+            },
+            {
+              "active": "R7",
+              "bt": 6,
+              "cut": [
+                "L0",
+                "R4"
+              ],
+              "pivot": "L0"
+            },
+            {
+              "active": "R4",
+              "bt": 5,
+              "cut": [
+                "L5",
+                "R6"
+              ],
+              "pivot": "L5"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L2",
+        "u_s": 4
+      },
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "deep_pols": "FFFF---F",
+        "df_s": 31,
+        "df_t": 17,
+        "dp_s": 2,
+        "m_edges_s": 14,
+        "margin": 12,
+        "match_size": 7,
+        "matched_pairs": [
+          [
+            "L4",
+            "R5"
+          ],
+          [
+            "S4",
+            "A4"
+          ],
+          [
+            "R4",
+            "R4"
+          ],
+          [
+            "S5",
+            "A5"
+          ],
+          [
+            "S6",
+            "A6"
+          ],
+          [
+            "T6",
+            "R6"
+          ],
+          [
+            "R6",
+            "S0"
+          ]
+        ],
+        "max_deep_depth": 6,
+        "near_j1_ok": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "s": "T5",
+        "sample_witness": {
+          "dir": "C->H",
+          "final_beta": null,
+          "final_bt": 5,
+          "goal": "W",
+          "open": [
+            "L2",
+            "R3"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L2",
+              "bt": 8,
+              "cut": [
+                "A4",
+                "B4"
+              ],
+              "pivot": "B4"
+            },
+            {
+              "active": "R3",
+              "bt": 7,
+              "cut": [
+                "L4",
+                "R5"
+              ],
+              "pivot": "L4"
+            },
+            {
+              "active": "A4",
+              "bt": 8,
+              "cut": [
+                "B5",
+                "T5"
+              ],
+              "pivot": "T5"
+            },
+            {
+              "active": "R5",
+              "bt": 7,
+              "cut": [
+                "L6",
+                "R7"
+              ],
+              "pivot": "L6"
+            },
+            {
+              "active": "R7",
+              "bt": 6,
+              "cut": [
+                "L0",
+                "R4"
+              ],
+              "pivot": "L0"
+            },
+            {
+              "active": "R4",
+              "bt": 5,
+              "cut": [
+                "L5",
+                "R6"
+              ],
+              "pivot": "L5"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L2",
+        "u_s": 4,
+        "u_s_before_match": 11,
+        "unmatched_s": [
+          "B4",
+          "L5",
+          "L6",
+          "B6"
+        ]
+      },
+      "deep_hits": 56,
+      "delta_m": 15,
+      "f_count": 279,
+      "k": 8,
+      "max_df": 32,
+      "n": 48,
+      "name": "k8-2run",
+      "passing_ordered_pairs": 132,
+      "word": "1 4 3 2 8 7 6 5"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": null,
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6
+        ],
+        "deep_pols": "-----+--",
+        "df_s": 7,
+        "df_t": 7,
+        "dp_s": 2,
+        "m_edges_s": 38,
+        "margin": 3,
+        "match_size": 27,
+        "matched_pairs": [
+          [
+            "B0",
+            "T0"
+          ],
+          [
+            "T0",
+            "R0"
+          ],
+          [
+            "R0",
+            "L3"
+          ],
+          [
+            "L1",
+            "S3"
+          ],
+          [
+            "S1",
+            "A1"
+          ],
+          [
+            "B1",
+            "T1"
+          ],
+          [
+            "T1",
+            "R3"
+          ],
+          [
+            "R1",
+            "L4"
+          ],
+          [
+            "L2",
+            "S2"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "T2",
+            "R2"
+          ],
+          [
+            "R2",
+            "L1"
+          ],
+          [
+            "L3",
+            "S1"
+          ],
+          [
+            "S3",
+            "A3"
+          ],
+          [
+            "B3",
+            "T3"
+          ],
+          [
+            "T3",
+            "R1"
+          ],
+          [
+            "R3",
+            "L2"
+          ],
+          [
+            "L4",
+            "S4"
+          ],
+          [
+            "S4",
+            "A4"
+          ],
+          [
+            "B4",
+            "T4"
+          ],
+          [
+            "T4",
+            "R4"
+          ],
+          [
+            "T5",
+            "B5"
+          ],
+          [
+            "R5",
+            "T5"
+          ],
+          [
+            "B6",
+            "A6"
+          ],
+          [
+            "S7",
+            "A7"
+          ],
+          [
+            "B7",
+            "T7"
+          ]
+        ],
+        "max_deep_depth": 7,
+        "near_j1_ok": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "s": "S5",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 5,
+          "goal": "W",
+          "open": [
+            "L5",
+            "S5"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "L5",
+              "bt": 7,
+              "cut": [
+                "R6",
+                "L7"
+              ],
+              "pivot": "R6"
+            },
+            {
+              "active": "S5",
+              "bt": 8,
+              "cut": [
+                "A0",
+                "B0"
+              ],
+              "pivot": "A0"
+            },
+            {
+              "active": "L7",
+              "bt": 7,
+              "cut": [
+                "R4",
+                "L5"
+              ],
+              "pivot": "R4"
+            },
+            {
+              "active": "B0",
+              "bt": 7,
+              "cut": [
+                "L0",
+                "R7"
+              ],
+              "pivot": "L0"
+            },
+            {
+              "active": "R7",
+              "bt": 6,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "L6"
+            },
+            {
+              "active": "L5",
+              "bt": 5,
+              "cut": [
+                "A0",
+                "S5"
+              ],
+              "pivot": "S5"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L0",
+        "u_s": 3,
+        "u_s_before_match": 30,
+        "unmatched_s": [
+          "R4",
+          "T6",
+          "R6"
+        ]
+      },
+      "deep_hits": 0,
+      "delta_m": 40,
+      "f_count": 112,
+      "k": 8,
+      "max_df": 7,
+      "n": 48,
+      "name": "k8-3run",
+      "passing_ordered_pairs": 112,
+      "word": "1 4 3 2 5 8 7 6"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": null,
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6
+        ],
+        "deep_pols": "+++-+---",
+        "df_s": 20,
+        "df_t": 21,
+        "dp_s": 2,
+        "m_edges_s": 25,
+        "margin": 14,
+        "match_size": 11,
+        "matched_pairs": [
+          [
+            "A0",
+            "B0"
+          ],
+          [
+            "A1",
+            "B1"
+          ],
+          [
+            "A2",
+            "B2"
+          ],
+          [
+            "B3",
+            "A3"
+          ],
+          [
+            "T4",
+            "B4"
+          ],
+          [
+            "R4",
+            "T4"
+          ],
+          [
+            "B5",
+            "T5"
+          ],
+          [
+            "T5",
+            "R5"
+          ],
+          [
+            "S6",
+            "A6"
+          ],
+          [
+            "B6",
+            "T6"
+          ],
+          [
+            "B7",
+            "A7"
+          ]
+        ],
+        "max_deep_depth": 7,
+        "near_j1_ok": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "near_j3_ok": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "s": "S4",
+        "sample_witness": {
+          "dir": "C->H",
+          "final_beta": null,
+          "final_bt": 5,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "A0",
+              "bt": 8,
+              "cut": [
+                "L5",
+                "R6"
+              ],
+              "pivot": "L5"
+            },
+            {
+              "active": "R6",
+              "bt": 7,
+              "cut": [
+                "R4",
+                "L7"
+              ],
+              "pivot": "L7"
+            },
+            {
+              "active": "B0",
+              "bt": 8,
+              "cut": [
+                "L4",
+                "S4"
+              ],
+              "pivot": "S4"
+            },
+            {
+              "active": "R4",
+              "bt": 7,
+              "cut": [
+                "A0",
+                "L5"
+              ],
+              "pivot": "L5"
+            },
+            {
+              "active": "L4",
+              "bt": 6,
+              "cut": [
+                "L2",
+                "R3"
+              ],
+              "pivot": "R3"
+            },
+            {
+              "active": "A0",
+              "bt": 5,
+              "cut": [
+                "B0",
+                "S4"
+              ],
+              "pivot": "B0"
+            }
+          ],
+          "steps_count": 6
+        },
+        "t": "L5",
+        "u_s": 6,
+        "u_s_before_match": 17,
+        "unmatched_s": [
+          "R1",
+          "S2",
+          "T3",
+          "R3",
+          "R5",
+          "T7"
+        ]
+      },
+      "deep_hits": 0,
+      "delta_m": 25,
+      "f_count": 285,
+      "k": 8,
+      "max_df": 22,
+      "n": 48,
+      "name": "k8-PPSS",
+      "passing_ordered_pairs": 262,
+      "word": "1 -8 -5 -6 -7 -2 -3 -4"
+    },
+    {
+      "aux1_cap_hits": 0,
+      "best_d6": null,
+      "best_d7": {
+        "cap_hits": 0,
+        "deep_depths": [
+          7,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7
+        ],
+        "deep_pols": "----+---",
+        "df_s": 14,
+        "df_t": 17,
+        "dp_s": 3,
+        "m_edges_s": 30,
+        "margin": 8,
+        "match_size": 15,
+        "matched_pairs": [
+          [
+            "S0",
+            "A0"
+          ],
+          [
+            "B0",
+            "T0"
+          ],
+          [
+            "S1",
+            "A1"
+          ],
+          [
+            "S2",
+            "A2"
+          ],
+          [
+            "B2",
+            "T2"
+          ],
+          [
+            "B3",
+            "A3"
+          ],
+          [
+            "S4",
+            "L4"
+          ],
+          [
+            "A4",
+            "S4"
+          ],
+          [
+            "T4",
+            "B4"
+          ],
+          [
+            "S5",
+            "A5"
+          ],
+          [
+            "B5",
+            "T5"
+          ],
+          [
+            "B6",
+            "T6"
+          ],
+          [
+            "T6",
+            "R6"
+          ],
+          [
+            "S7",
+            "A7"
+          ],
+          [
+            "B7",
+            "T7"
+          ]
+        ],
+        "max_deep_depth": 7,
+        "near_j1_ok": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "near_j3_ok": [
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "s": "R1",
+        "sample_witness": {
+          "dir": "H->C",
+          "final_beta": null,
+          "final_bt": 5,
+          "goal": "W",
+          "open": [
+            "A0",
+            "B0"
+          ],
+          "persistent_all_blocks": true,
+          "steps": [
+            {
+              "active": "B0",
+              "bt": 9,
+              "cut": [
+                "L6",
+                "S6"
+              ],
+              "pivot": "S6"
+            },
+            {
+              "active": "A0",
+              "bt": 10,
+              "cut": [
+                "T1",
+                "R1"
+              ],
+              "pivot": "R1"
+            },
+            {
+              "active": "L6",
+              "bt": 9,
+              "cut": [
+                "L0",
+                "R7"
+              ],
+              "pivot": "R7"
+            },
+            {
+              "active": "L0",
+              "bt": 8,
+              "cut": [
+                "R2",
+                "L3"
+              ],
+              "pivot": "L3"
+            },
+            {
+              "active": "R2",
+              "bt": 7,
+              "cut": [
+                "R0",
+                "L1"
+              ],
+              "pivot": "L1"
+            },
+            {
+              "active": "R0",
+              "bt": 6,
+              "cut": [
+                "R5",
+                "L6"
+              ],
+              "pivot": "R5"
+            },
+            {
+              "active": "T1",
+              "bt": 5,
+              "cut": [
+                "R1",
+                "L2"
+              ],
+              "pivot": "R1"
+            }
+          ],
+          "steps_count": 7
+        },
+        "t": "S6",
+        "u_s": 7,
+        "u_s_before_match": 22,
+        "unmatched_s": [
+          "L1",
+          "B1",
+          "R3",
+          "R4",
+          "L5",
+          "R6",
+          "L7"
+        ]
+      },
+      "deep_hits": 0,
+      "delta_m": 30,
+      "f_count": 226,
+      "k": 8,
+      "max_df": 17,
+      "n": 48,
+      "name": "k8-PS",
+      "passing_ordered_pairs": 244,
+      "word": "1 -6 -7 -8 -5 -2 -3 -4"
+    }
+  ]
+}
